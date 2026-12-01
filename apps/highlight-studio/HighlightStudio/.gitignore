@@ -1,0 +1,15 @@
+# SwiftPM
+.build/
+
+# make_app_bundle.sh の成果物
+build/
+
+# Xcode
+DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# macOS
+.DS_Store
+
+# 注意: HighlightStudio.xcodeproj は配布物（同梱プロジェクト）なので無視しない

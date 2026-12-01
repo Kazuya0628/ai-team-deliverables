@@ -1,0 +1,21 @@
+# XcodeGen 用プロジェクト定義（任意ツール。なければ同梱の HighlightStudio.xcodeproj を使う）
+# 使い方: xcodegen generate で HighlightStudio.xcodeproj を再生成できる
+name: HighlightStudio
+options:
+  bundleIdPrefix: com.aiteam
+  deploymentTarget:
+    macOS: "14.0"
+targets:
+  HighlightStudio:
+    type: application
+    platform: macOS
+    sources:
+      - Sources
+    settings:
+      base:
+        SWIFT_VERSION: "5.0"
+        CODE_SIGN_IDENTITY: "-"
+        CODE_SIGN_STYLE: Manual
+        GENERATE_INFOPLIST_FILE: YES
+        MACOSX_DEPLOYMENT_TARGET: "14.0"
+        PRODUCT_BUNDLE_IDENTIFIER: com.aiteam.highlightstudio
