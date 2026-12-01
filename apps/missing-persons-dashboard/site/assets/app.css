@@ -1,0 +1,498 @@
+/* missing-persons-dashboard のスタイル。依存ライブラリなし。ライト/ダーク両対応（OS の設定に従う）。 */
+
+:root {
+  color-scheme: light dark;
+  --bg: #f9f9f7;
+  --surface: #fcfcfb;
+  --text: #0b0b0b;
+  --text-muted: #52514e;
+  --text-faint: #898781;
+  --line: rgba(11, 11, 11, 0.1);
+  --status-searching: #ec835a;
+  --status-good: #0ca30c;
+  --status-critical: #d03b3b;
+  --status-warning: #fab219;
+  --radius: 10px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0d0d0d;
+    --surface: #1a1a19;
+    --text: #f0efec;
+    --text-muted: #c3c2b7;
+    --text-faint: #898781;
+    --line: rgba(255, 255, 255, 0.1);
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0 16px 48px;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", "Meiryo", sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.skip-link {
+  position: absolute;
+  left: 16px;
+  top: -64px;
+  padding: 8px 16px;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.skip-link:focus {
+  top: 16px;
+}
+
+:focus-visible {
+  outline: 3px solid var(--status-searching);
+  outline-offset: 2px;
+}
+
+a {
+  color: var(--text);
+}
+
+code {
+  padding: 1px 6px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  font-size: 0.9em;
+  overflow-wrap: anywhere;
+}
+
+.page-header,
+.page-main,
+.page-footer {
+  max-width: 960px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.page-header {
+  padding-top: 24px;
+}
+
+.page-header__eyebrow {
+  margin: 0;
+  color: var(--text-faint);
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+}
+
+.page-header__title {
+  margin: 4px 0 8px;
+  font-size: clamp(1.5rem, 3.4vw, 2.1rem);
+  line-height: 1.3;
+}
+
+.page-header__lead {
+  margin: 0;
+}
+
+.panel {
+  margin-top: 24px;
+  padding: 20px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.panel__title {
+  margin: 0 0 12px;
+  font-size: 1.2rem;
+  line-height: 1.4;
+}
+
+/* 状態別の件数タイル。狭幅は2列、広幅は4列。押すとその状態で絞り込む */
+.stats__tiles {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.tile {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-height: 84px;
+  padding: 12px 14px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--tile-color, var(--line));
+  border-radius: var(--radius);
+  color: var(--text);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.tile--searching {
+  --tile-color: var(--status-searching);
+}
+
+.tile--good {
+  --tile-color: var(--status-good);
+}
+
+.tile--critical {
+  --tile-color: var(--status-critical);
+}
+
+.tile--warning {
+  --tile-color: var(--status-warning);
+}
+
+.tile:hover {
+  border-color: var(--tile-color);
+}
+
+.tile--selected {
+  border-width: 2px;
+  border-color: var(--tile-color);
+  background: var(--surface);
+  font-weight: 700;
+}
+
+.tile__label {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+.tile--selected .tile__label {
+  color: var(--text);
+}
+
+.tile__value {
+  font-size: 1.9rem;
+  font-weight: 800;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+}
+
+.tile__note {
+  color: var(--text-faint);
+  font-size: 0.8rem;
+}
+
+/* 絞り込みチップ。選択中は aria-pressed="true" ＋塗りで示す */
+.filters__group {
+  margin-top: 4px;
+}
+
+.filters__group + .filters__group {
+  margin-top: 12px;
+}
+
+.filters__label {
+  margin: 0 0 6px;
+  font-weight: 700;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip {
+  min-height: 36px;
+  padding: 4px 14px;
+  background: var(--bg);
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.chip:hover {
+  border-color: var(--text-muted);
+}
+
+.chip--active {
+  background: var(--text);
+  border-color: var(--text);
+  color: var(--bg);
+  font-weight: 700;
+}
+
+.filters__note {
+  margin: 12px 0 0;
+  color: var(--text-faint);
+  font-size: 0.85rem;
+}
+
+/* 事例の一覧 */
+.results__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 16px;
+}
+
+.results__summary {
+  margin: 0 0 12px;
+  color: var(--text-muted);
+  font-weight: 700;
+}
+
+.alert {
+  margin: 0 0 16px;
+  padding: 12px 14px;
+  background: rgba(208, 59, 59, 0.12);
+  border: 1px solid var(--status-critical);
+  border-radius: 6px;
+}
+
+.alert p {
+  margin: 0 0 4px;
+}
+
+.alert p:last-child {
+  margin-bottom: 0;
+}
+
+.results__section {
+  margin-top: 16px;
+}
+
+.results__subtitle {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin: 0 0 10px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid var(--line);
+  font-size: 1.05rem;
+}
+
+.results__subtitle-count {
+  color: var(--text-faint);
+  font-size: 0.85rem;
+  font-weight: 400;
+}
+
+.results__list {
+  display: grid;
+  gap: 12px;
+}
+
+.person {
+  padding: 14px 16px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--person-color, var(--line));
+  border-radius: var(--radius);
+}
+
+.person--searching {
+  --person-color: var(--status-searching);
+}
+
+.person--good {
+  --person-color: var(--status-good);
+}
+
+.person--critical {
+  --person-color: var(--status-critical);
+}
+
+.person--warning {
+  --person-color: var(--status-warning);
+}
+
+.person__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+}
+
+.person__name {
+  flex: 1 1 100%;
+  margin: 2px 0 0;
+  font-size: 1.2rem;
+  line-height: 1.4;
+}
+
+.person__age {
+  margin: 0;
+  color: var(--text-muted);
+}
+
+.person__summary {
+  margin: 10px 0 0;
+}
+
+.person__detail {
+  margin: 8px 0 0;
+  padding: 8px 12px;
+  background: var(--surface);
+  border-left: 3px solid var(--text-faint);
+  border-radius: 4px;
+}
+
+.person__spec {
+  display: grid;
+  gap: 4px;
+  margin: 12px 0 0;
+  padding: 0;
+}
+
+.person__spec-row {
+  display: grid;
+  grid-template-columns: 8em 1fr;
+  gap: 12px;
+}
+
+.person__spec dt {
+  color: var(--text-muted);
+  font-weight: 700;
+}
+
+.person__spec dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.person__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  margin: 12px 0 0;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+}
+
+.person__links:empty {
+  display: none;
+}
+
+.person__source {
+  color: var(--text);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.person__source:hover {
+  color: var(--text-muted);
+}
+
+/* 状態バッジ。色＋ラベル文字＋薄い背景で表現する（色だけに頼らない） */
+.badge {
+  display: inline-block;
+  padding: 2px 12px;
+  border: 1px solid var(--badge-color, var(--line));
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--badge-color, transparent) 14%, transparent);
+  color: var(--text);
+  font-size: 0.85rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.badge--searching {
+  --badge-color: var(--status-searching);
+}
+
+.badge--good {
+  --badge-color: var(--status-good);
+}
+
+.badge--critical {
+  --badge-color: var(--status-critical);
+}
+
+.badge--warning {
+  --badge-color: var(--status-warning);
+}
+
+/* color-mix 未対応の環境では、薄い背景の代わりに罫線色を敷く */
+@supports not (background: color-mix(in srgb, red 10%, transparent)) {
+  .badge {
+    background: var(--bg);
+  }
+}
+
+.results__empty {
+  margin-top: 16px;
+  padding: 20px 16px;
+  border: 1px dashed var(--line);
+  border-radius: var(--radius);
+}
+
+.results__empty p {
+  margin: 0;
+  font-weight: 700;
+}
+
+.results__empty p + p {
+  margin-top: 8px;
+  color: var(--text-muted);
+  font-weight: 400;
+  font-size: 0.92rem;
+}
+
+.results__meta {
+  margin: 16px 0 0;
+  color: var(--text-faint);
+  font-size: 0.85rem;
+}
+
+.page-footer {
+  margin-top: 24px;
+  color: var(--text-muted);
+  font-size: 0.88rem;
+}
+
+.page-footer p {
+  margin: 0;
+}
+
+.page-footer p + p {
+  margin-top: 8px;
+}
+
+/* 広幅: タイルを4列に */
+@media (min-width: 640px) {
+  .stats__tiles {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .panel {
+    padding: 16px;
+  }
+
+  .person__spec-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .person__spec dd {
+    margin-bottom: 4px;
+  }
+}

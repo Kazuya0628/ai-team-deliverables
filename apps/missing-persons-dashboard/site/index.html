@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>行方不明者ダッシュボード｜報道ベースの追跡状況</title>
+  <meta name="description" content="ニュースや警察発表で報じられた行方不明者を1人ごとに追跡し、まだ見つかっていないのか解決したのかを、出典付きで確認できるダッシュボードです。">
+  <link rel="stylesheet" href="./assets/app.css">
+  <script type="module" src="./assets/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#results">事例の一覧へ移動</a>
+
+  <header class="page-header">
+    <p class="page-header__eyebrow">missing-persons-dashboard</p>
+    <h1 class="page-header__title">行方不明者ダッシュボード</h1>
+    <p class="page-header__lead">
+      ニュースや警察発表で報じられた行方不明者を<strong>1人ごとに追跡</strong>し、
+      まだ見つかっていないのか、解決したのかを見られるダッシュボードです。
+      報道・警察発表の<strong>出典付き</strong>の事例だけを載せます（写真は扱いません）。
+    </p>
+  </header>
+
+  <main class="page-main">
+    <section class="panel stats" aria-labelledby="stats-title">
+      <h2 id="stats-title" class="panel__title">現在の状況</h2>
+      <div class="stats__tiles" id="status-tiles" role="group" aria-label="状態別の件数。押すとその状態で絞り込めます"></div>
+    </section>
+
+    <section class="panel filters" aria-labelledby="filters-title">
+      <h2 id="filters-title" class="panel__title">絞り込み</h2>
+      <div class="filters__group">
+        <p class="filters__label" id="status-filter-label">状態</p>
+        <div class="chips" id="status-chips" role="group" aria-labelledby="status-filter-label"></div>
+      </div>
+      <div class="filters__group">
+        <p class="filters__label" id="pref-filter-label">都道府県</p>
+        <div class="chips" id="pref-chips" role="group" aria-labelledby="pref-filter-label"></div>
+      </div>
+      <p class="filters__note">選んだ絞り込みはURLにも反映されます（例: <code>?status=捜索中&amp;pref=東京都</code>）。URLを共有すると、同じ絞り込みで開けます。</p>
+    </section>
+
+    <section class="panel results" id="results" aria-labelledby="results-title">
+      <div class="results__head">
+        <h2 id="results-title" class="panel__title">事例の一覧</h2>
+        <p class="results__summary" id="results-summary" aria-live="polite">読み込み中です。</p>
+      </div>
+      <div class="alert" id="load-error" role="alert" hidden></div>
+
+      <section class="results__section" id="missing-section" aria-labelledby="missing-title">
+        <h3 id="missing-title" class="results__subtitle">捜索中<span class="results__subtitle-count" id="missing-count"></span></h3>
+        <div class="results__list" id="missing-list"></div>
+      </section>
+
+      <section class="results__section" id="resolved-section" aria-labelledby="resolved-title">
+        <h3 id="resolved-title" class="results__subtitle">解決済み<span class="results__subtitle-count" id="resolved-count"></span></h3>
+        <div class="results__list" id="resolved-list"></div>
+      </section>
+
+      <div class="results__empty" id="list-empty" hidden></div>
+      <p class="results__meta" id="data-meta"></p>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <p>
+      このダッシュボードのデータは、公表された報道・警察発表に基づく<strong>手動登録</strong>であり、<strong>網羅性はありません</strong>。
+      載っていない事例が存在しないことを意味しません。最新の状況は、各カードの出典リンク先で必ず確認してください。
+    </p>
+    <p>
+      記載内容に誤りを見つけた場合は、GitHubリポジトリ（Kazuya0628/ai-team-deliverables）の Issue など経由で修正を受け付けています。
+      写真は扱わず、テキストと出典リンクのみを掲載します。
+    </p>
+  </footer>
+
+  <noscript>
+    <p class="alert">このアプリを使うには、ブラウザの JavaScript を有効にしてください。</p>
+  </noscript>
+</body>
+</html>

@@ -8,6 +8,7 @@ AIチームが開発するアプリの一覧と状態です。新しいアプリ
 |---|---|---|---|---|---|
 | kanto-stay-search | 関東圏（＋静岡東部）の金曜1泊・大人最大4名・1部屋総額で泊まれる宿を、空室を確認できたものだけ一覧にする静的Webアプリ | 開発中 | 0.3.0 | apps/kanto-stay-search/ | 2026-11-24 |
 | muse-surechigai | 他人のMuseに作らせた事例を、DSのすれ違い通信のようにカード（JSON）交換する試作。静的サイト＋手動インポート＋共有置き場（exchange/）での自動交換＋依頼文テンプレートのLINE送信導線。カード形式は schema/ のJSON Schemaで定義 | 開発中 | 0.2.1 | apps/muse-surechigai/ | 2026-11-26 |
+| missing-persons-dashboard | 報道・警察発表ベースで行方不明者を1人ごとに追跡し、「捜索中か／解決したか」を見られる静的ダッシュボード。出典URL必須・写真なし・手動登録（persons.json を直接編集）。初期データ1件 | 開発中 | 0.1.0 | apps/missing-persons-dashboard/ | 2026-12-01 |
 
 ## 管理ルール
 
