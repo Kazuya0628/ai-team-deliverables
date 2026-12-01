@@ -65,7 +65,7 @@ apps/highlight-studio/
 └── HighlightStudio/           … Swift プロジェクト一式
     ├── Package.swift          … SwiftPM（swift build / Xcode で直接開ける）
     ├── project.yml            … XcodeGen 用（任意ツール。なくてもビルド可）
-    ├── HighlightStudio.xcodeproj/ … 生成済み Xcode プロジェクト（同梱）
+    ├── HighlightStudio.xcodeproj/ … Xcode プロジェクト（未生成。初回に Mac 側で `python3 tools/gen_xcodeproj.py` を実行して生成。再生成可）
     ├── .gitignore
     ├── Info.plist             … .app バンドル化作成用
     ├── scripts/
@@ -459,7 +459,7 @@ final class ExchangeService: Sendable {
 
 ## 9. ビルド構成（3経路）
 
-1. **同梱の Xcode プロジェクト**（推奨）: `HighlightStudio.xcodeproj` をダブルクリック → Xcode 15 以降で ⌘R。プロジェクトは `tools/gen_xcodeproj.py` が生成（再生成可: `python3 tools/gen_xcodeproj.py`）。
+1. **生成した Xcode プロジェクト**（推奨）: 初回に `python3 tools/gen_xcodeproj.py` を実行して `HighlightStudio.xcodeproj` を生成（再生成可）→ 生成された `HighlightStudio.xcodeproj` をダブルクリック → Xcode 15 以降で ⌘R。
 2. **SwiftPM**: `swift build -c release` → `scripts/make_app_bundle.sh` で `build/HighlightStudio.app` を作成。Xcode なし（Command Line Tools のみ）でも可。`open Package.swift` で Xcode からも開ける。
 3. **XcodeGen**: `project.yml` があり XcodeGen があれば `xcodegen` で生成可（任意）。
 

@@ -38,7 +38,7 @@ final class AudioAnalysisService: Sendable {
         static let windowSize = 1024
         static let hopSize = 512
         static let binCount = 513          // 0...512（N/2 + 1）
-        static let log2n = vDSP_Length(11)
+        static let log2n = vDSP_Length(10)  // windowSize=1024 点に対応（2^10 = 1024）
         static let smoothingFrames = 4     // flux の移動平均幅
         static let maxDurationSeconds = 1800.0  // 30分
         static let silenceThreshold: Float = 1e-4

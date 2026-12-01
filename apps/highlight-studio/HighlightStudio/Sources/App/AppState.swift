@@ -217,8 +217,10 @@ final class AppState: ObservableObject {
                 let service = exportService
                 let codec = exportCodec
                 let media = mediaItems
+                var exportDocument = doc  // 値型のコピー。シートで選択された解像度を反映する
+                exportDocument.resolution = exportResolution
                 try await service.export(
-                    document: doc,
+                    document: exportDocument,
                     media: media,
                     codec: codec,
                     to: url,
