@@ -71,8 +71,62 @@
       "status_source_url": "https://news.ntv.co.jp/n/jrt/category/society/jr8674427c7c9042358be751cfe2771727",
       "status_updated_at": null,
       "summary": "藍住町の26歳女性。11月27日午後5時ごろに自宅にいるところを確認されて以降、行方がわからなくなっている。同居家族が27日に交番へ届け出、板野警察署が情報提供を呼びかけている。"
+    },
+    {
+      "added_at": "2026-12-02",
+      "age": 79,
+      "city": "仙北市",
+      "id": "akita-semboku-20211014-01",
+      "last_checked_at": "2026-12-02",
+      "missing_date": "2021-10-14",
+      "name": "佐藤弘一",
+      "prefecture": "秋田県",
+      "sex": "男",
+      "source_name": "秋田県警察 行方不明者公開コーナー（仙北警察署・PDF 001_r01-18.pdf）",
+      "source_url": "https://www.police.pref.akita.lg.jp/uploads/public/pages_0000000421_00/001_r01-18.pdf",
+      "status": "捜索中",
+      "status_detail": "2026-12-02時点で秋田県警の行方不明者公開コーナーに掲載されており、仙北警察署（0187-53-2111）が情報提供を呼びかけている。",
+      "status_source_url": "https://www.police.pref.akita.lg.jp/kenkei/inform/missing",
+      "status_updated_at": null,
+      "summary": "仙北市田沢湖生保沢の佐藤弘一さん（79）。2021年（令和3年）10月14日、仙北市田沢湖生保沢字西田場付近で所在不明となった。身長165cmくらいのやせ型。紺色のジャンパー、ベージュ色のズボン、黒色の長靴を着用していた。認知症の既往がある。PDF本文では公表日 令和3年10月18日・事件番号 令和3年第20号とされるが、公開コーナーのリンク表記は「令和元年第18号」で番号に不一致がある（氏名・年齢・失踪日はPDF本文に基づく）。"
+    },
+    {
+      "added_at": "2026-12-02",
+      "age": 86,
+      "city": "大館市",
+      "id": "akita-odate-20171123-01",
+      "last_checked_at": "2026-12-02",
+      "missing_date": "2017-11-23",
+      "name": "奈良 シナ",
+      "prefecture": "秋田県",
+      "sex": "女",
+      "source_name": "秋田県警察 行方不明者公開コーナー（大館警察署 平成29年第43号）",
+      "source_url": "https://www.police.pref.akita.lg.jp/uploads/public/pages_0000000421_00/002_h29-43.pdf",
+      "status": "捜索中",
+      "status_detail": "2026-12-02時点で秋田県警の行方不明者公開コーナーに掲載されており、大館警察署生活安全課（0186-42-4111）が情報提供を呼びかけている。",
+      "status_source_url": "https://www.police.pref.akita.lg.jp/kenkei/inform/missing",
+      "status_updated_at": null,
+      "summary": "大館市在住の奈良シナさん（86）。2017年（平成29年）11月23日、大館市内の自宅から所在不明となった（11月24日受理・平成29年第43号）。身長約150cmのやせ型で、耳までのパーマがかかった黒髪。ベージュの防寒着、黒色のズボン、黒色の防寒靴、黒色の帽子を着用し、水色の手提げカバンを持っていた。"
+    },
+    {
+      "added_at": "2026-12-02",
+      "age": 76,
+      "city": "仙北市",
+      "id": "akita-semboku-20150919-01",
+      "last_checked_at": "2026-12-02",
+      "missing_date": "2015-09-19",
+      "name": "伊藤淑子",
+      "prefecture": "秋田県",
+      "sex": "不明",
+      "source_name": "秋田県警察 行方不明者公開コーナー（仙北警察署 平成27年第20号）",
+      "source_url": "https://www.police.pref.akita.lg.jp/uploads/public/pages_0000000421_00/006_h27-20.pdf",
+      "status": "捜索中",
+      "status_detail": "2026-12-02時点で秋田県警の行方不明者公開コーナーに掲載されており、仙北警察署生活安全係（0187-53-2111）が情報提供を呼びかけている。",
+      "status_source_url": "https://www.police.pref.akita.lg.jp/kenkei/inform/missing",
+      "status_updated_at": null,
+      "summary": "伊藤淑子さん（当時76）。2015年（平成27年）9月19日、秋田県仙北市所在の玉川温泉から所在不明となった（9月20日受理・平成27年第20号）。身長145cm、細身、白髪交じり。茶色と白色の長袖シャツ、灰色のズボン、ピンク色のスニーカーを着用していた。PDF内に性別の記載がなく「不明」として登録。"
     }
   ],
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T08:30:00+09:00"
+  "updatedAt": "2026-12-02T08:45:00+09:00"
 }
