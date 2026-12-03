@@ -13,10 +13,10 @@
 
 | 県 | ドメイン（既知の実績） | ページ候補（未検証） |
 |---|---|---|
-| 北海道 | police.pref.hokkaido.lg.jp（2026-03 リニューアル） | 「安全なくらし＞捜査活動・情報提供」配下。更新情報一覧ページから行方不明者関連を辿る。sitemap.xml は 404 を確認済み |
+| 北海道 | police.pref.hokkaido.lg.jp（2026-03 リニューアル） | 「安全なくらし＞捜査活動・情報提供」配下。更新情報一覧ページから行方不明者関連を辿る。sitemap.xml は 404 を確認済み。**12-02（3回目実行）: トップの jina 経由取得は500で未達。archive.org 挟み経路も jina→archive.org の500で未遂（jina の archive.org ドメインブロック自体は解除済みを確認）。次回は jina 再試行または国内環境で** |
 | 青森 | police.pref.aomori.lg.jp？ | 「行方不明者に関する情報」。ドメイン自体が未確認（接続エラー） |
 | 岩手 | police.pref.iwate.jp？ | 「行方不明者に関する情報」。ドメイン未確認（接続エラー） |
-| 宮城 | police.pref.miyagi.jp（robots 確認済み） | トップに「情報提供のお願い」セクションあり。その配下に行方不明者情報がある可能性大 |
+| 宮城 | police.pref.miyagi.jp（robots 確認済み） | **✅ 検証済み・登録済み（2026-12-02）: `https://www.police.pref.miyagi.jp/kentai/yukuehumei/yukuehumei.html`（行方不明者情報提供のお願い・県民安全対策課）。掲載19件を persons.json に登録。残課題は各人の詳細PDFのURL特定** |
 | 秋田 | police.pref.akita.lg.jp（robots 確認済み） | robots の Sitemap: 行に /api/sitemap.xml（XML読取は未解決）。「情報提供」系ページを探す |
 | 山形 | police.pref.yamagata.yamagata.jp | 「行方不明者に関する情報」 |
 | 福島 | police.pref.fukushima.lg.jp | 「行方不明者に関する情報」 |
@@ -28,7 +28,7 @@
 | 茨城 | police.pref.ibaraki.jp または lg.jp | 「行方不明者に関する情報」 |
 | 栃木 | police.pref.tochigi.lg.jp | 「行方不明者に関する情報」 |
 | 群馬 | police.pref.gunma.jp | 「行方不明者に関する情報」 |
-| 埼玉 | police.pref.saitama.lg.jp | 「行方不明者に関する情報」 |
+| 埼玉 | police.pref.saitama.lg.jp | 「行方不明者に関する情報」。**12-02（3回目実行）: トップページの jina 経由取得に成功したがナビ展開が出力されずURL未発見。`/sitemap.html` の確認が次（jina 500で未確認）。パスは `a0030` 等の短コード形式で推測不可** |
 | 千葉 | police.chiba.jp | 「行方不明者に関する情報」 |
 | 東京 | keishicho.metro.tokyo.lg.jp | 一般一覧なし。「行方不明者の捜索」手続きページ（/tetsuzuki/missing/ 配下と推定）＋特異事案はプレスで個別追跡 |
 | 神奈川 | police.pref.kanagawa.lg.jp | 「行方不明者に関する情報」（既存登録の横浜の事例と突き合わせ要） |
