@@ -1,264 +1,21 @@
 {
   "schemaVersion": 1,
   "priceBasis": "perRoomStayTaxIncluded",
-  "updatedAt": "2026-11-27T10:13:00+09:00",
+  "updatedAt": "2026-12-04T10:12:00+09:00",
   "entries": [
     {
-      "areaId": "kanagawa",
-      "cancellation": {
-        "text": "返金不可（日程変更可）"
-      },
-      "checkedAt": "2026-11-27T09:47:00+09:00",
-      "conditions": {
-        "adults": 4,
-        "checkin": "2026-12-04",
-        "checkout": "2026-12-05",
-        "rooms": 1
-      },
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥8,068 税・手数料込」と表示され、税込総額を確認（返金不可・日程変更可のプラン。キャンセル無料プランは￥10,085）",
-      "hotelName": "Retrospect Stay Yokohama Chinatown",
-      "id": "retrospect-stay-yokohama-chinatown-booking-20261204",
-      "location": "神奈川県横浜市中区",
-      "meal": {
-        "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
-      },
-      "planName": "（プラン名なし）",
-      "planUrl": "https://www.booking.com/hotel/jp/retrospect-stay-yokohama.ja.html?checkin=2026-12-04&checkout=2026-12-05&group_adults=4&no_rooms=1",
-      "priceBasis": "perRoomStayTaxIncluded",
-      "priceTotal": 8068,
-      "roomType": "エコノミー 4人部屋 共用バスルーム",
-      "sourceLabel": "Booking.com"
-    },
-    {
       "areaId": "chiba",
       "cancellation": {
-        "text": "2026年12月3日までキャンセル無料"
+        "text": "2026年12月10日前までキャンセル無料、2026年12月8日になるまでお支払い不要"
       },
-      "checkedAt": "2026-11-27T09:47:00+09:00",
-      "conditions": {
-        "adults": 4,
-        "checkin": "2026-12-04",
-        "checkout": "2026-12-05",
-        "rooms": 1
-      },
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥9,000 税・手数料込」「朝食込み」と表示され、税込総額を確認",
-      "hotelName": "ののてる成田",
-      "id": "nonoteru-narita-20261204",
-      "location": "千葉県成田市",
-      "meal": {
-        "code": "breakfast",
-        "label": "朝食付き（宿泊料金に含まれます）"
-      },
-      "planName": "（プラン名なし）",
-      "planUrl": "https://www.booking.com/hotel/jp/nonoterucheng-tian-nono-teru-narita.ja.html?checkin=2026-12-04&checkout=2026-12-05&group_adults=4&no_rooms=1",
-      "priceBasis": "perRoomStayTaxIncluded",
-      "priceTotal": 9000,
-      "roomType": "4人部屋 ガーデンビュー",
-      "sourceLabel": "Booking.com"
-    },
-    {
-      "areaId": "chiba",
-      "cancellation": {
-        "text": "返金不可（日程変更可）"
-      },
-      "checkedAt": "2026-11-27T09:47:00+09:00",
-      "conditions": {
-        "adults": 4,
-        "checkin": "2026-12-04",
-        "checkout": "2026-12-05",
-        "rooms": 1
-      },
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥9,284 税・手数料込」と表示され、税込総額を確認",
-      "hotelName": "Narita Airport Samurai Hostel",
-      "id": "narita-airport-samurai-hostel-20261204",
-      "location": "千葉県九十九里町",
-      "meal": {
-        "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
-      },
-      "planName": "（プラン名なし）",
-      "planUrl": "https://www.booking.com/hotel/jp/naritaeapoto-samuraihosuteru.ja.html?checkin=2026-12-04&checkout=2026-12-05&group_adults=4&no_rooms=1",
-      "priceBasis": "perRoomStayTaxIncluded",
-      "priceTotal": 9284,
-      "roomType": "4人部屋 共用バスルーム",
-      "sourceLabel": "Booking.com"
-    },
-    {
-      "areaId": "tokyo",
-      "cancellation": {
-        "text": "返金不可（日程変更可）"
-      },
-      "checkedAt": "2026-11-27T09:47:00+09:00",
-      "conditions": {
-        "adults": 4,
-        "checkin": "2026-12-04",
-        "checkout": "2026-12-05",
-        "rooms": 1
-      },
-      "evidence": "Booking.comの宿ページ料金表に「料金 ￥9,790 税・手数料込」と表示され税込総額を確認。料金表に「別 市税」の表示あり",
-      "hotelName": "ナイスホステル亀有",
-      "id": "nice-hostel-kameari-20261204",
-      "location": "東京都葛飾区",
-      "meal": {
-        "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
-      },
-      "planName": "（プラン名なし）",
-      "planUrl": "https://www.booking.com/hotel/jp/naisuhosuterugui-you.ja.html?checkin=2026-12-04&checkout=2026-12-05&group_adults=4&no_rooms=1",
-      "priceBasis": "perRoomStayTaxIncluded",
-      "priceTotal": 9790,
-      "roomType": "スタンダード 4人部屋",
-      "sourceLabel": "Booking.com"
-    },
-    {
-      "areaId": "kanagawa",
-      "cancellation": {
-        "text": "2026年11月29日までキャンセル無料"
-      },
-      "checkedAt": "2026-11-27T09:47:00+09:00",
-      "conditions": {
-        "adults": 4,
-        "checkin": "2026-12-04",
-        "checkout": "2026-12-05",
-        "rooms": 1
-      },
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥11,142 税・手数料込」と表示され、税込総額を確認",
-      "hotelName": "RetroSpect Stay Yokohama - Vacation STAY 03277v",
-      "id": "retrospect-stay-yokohama-vacation-03277v-20261204",
-      "location": "神奈川県横浜市中区",
-      "meal": {
-        "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
-      },
-      "planName": "（プラン名なし）",
-      "planUrl": "https://www.booking.com/hotel/jp/retrospect-stay-yokohama-vacation-stay-03277v.ja.html?checkin=2026-12-04&checkout=2026-12-05&group_adults=4&no_rooms=1",
-      "priceBasis": "perRoomStayTaxIncluded",
-      "priceTotal": 11142,
-      "roomType": "スタジオ（シングルベッド4台）",
-      "sourceLabel": "Booking.com"
-    },
-    {
-      "areaId": "tokyo",
-      "cancellation": {
-        "text": "返金不可（日程変更可）"
-      },
-      "checkedAt": "2026-11-27T09:47:00+09:00",
-      "conditions": {
-        "adults": 4,
-        "checkin": "2026-12-04",
-        "checkout": "2026-12-05",
-        "rooms": 1
-      },
-      "evidence": "Booking.comの宿ページ料金表に「料金 ￥9,500 ＋税・手数料（￥3,000）」と表示され、合計￥12,500（税込）を確認",
-      "hotelName": "HOTEL LUANA in IKEBUKURO HIGASHINAGASAKI",
-      "id": "hotel-luana-ikebukuro-higashinagasaki-20261204",
-      "location": "東京都豊島区",
-      "meal": {
-        "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
-      },
-      "planName": "（プラン名なし）",
-      "planUrl": "https://www.booking.com/hotel/jp/luana-in-ikebukuro-higashinagasaki.ja.html?checkin=2026-12-04&checkout=2026-12-05&group_adults=4&no_rooms=1",
-      "priceBasis": "perRoomStayTaxIncluded",
-      "priceTotal": 12500,
-      "roomType": "スタンダード ファミリールーム（ダブルベッド2台・ソファベッド1台）",
-      "sourceLabel": "Booking.com"
-    },
-    {
-      "areaId": "tokyo",
-      "cancellation": {
-        "text": "2026年12月2日までキャンセル無料"
-      },
-      "checkedAt": "2026-11-27T09:47:00+09:00",
-      "conditions": {
-        "adults": 4,
-        "checkin": "2026-12-04",
-        "checkout": "2026-12-05",
-        "rooms": 1
-      },
-      "evidence": "Booking.comの宿ページ料金表に「料金 ￥14,000 税・手数料込」と表示され税込総額を確認。料金表に「別 市税」の表示あり",
-      "hotelName": "Rhodes Otsuka Hotel",
-      "id": "rhodes-otsuka-hotel-20261204",
-      "location": "東京都豊島区",
-      "meal": {
-        "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
-      },
-      "planName": "（プラン名なし）",
-      "planUrl": "https://www.booking.com/hotel/jp/rhodes-otsuka-dong-jing.ja.html?checkin=2026-12-04&checkout=2026-12-05&group_adults=4&no_rooms=1",
-      "priceBasis": "perRoomStayTaxIncluded",
-      "priceTotal": 14000,
-      "roomType": "4人部屋（二段ベッド2台）",
-      "sourceLabel": "Booking.com"
-    },
-    {
-      "areaId": "shizuoka-east",
-      "cancellation": {
-        "text": "返金不可"
-      },
-      "checkedAt": "2026-11-27T09:47:00+09:00",
-      "conditions": {
-        "adults": 4,
-        "checkin": "2026-12-04",
-        "checkout": "2026-12-05",
-        "rooms": 1
-      },
-      "evidence": "Booking.comの宿ページ料金表に「料金は￥9,072です」「＋税・手数料（￥5,800）」と表示され、合計￥14,872（税込）を確認（返金不可プラン。キャンセル無料プランは￥15,304で予算超え）",
-      "hotelName": "Hotel MR TOMO ATAMI 401",
-      "id": "hotel-mr-tomo-atami-401-20261204",
-      "location": "静岡県熱海市",
-      "meal": {
-        "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
-      },
-      "planName": "（プラン名なし）",
-      "planUrl": "https://www.booking.com/hotel/jp/mr-tomo-atami-401.ja.html?checkin=2026-12-04&checkout=2026-12-05&group_adults=4&no_rooms=1",
-      "priceBasis": "perRoomStayTaxIncluded",
-      "priceTotal": 14872,
-      "roomType": "1ベッドルーム アパートメント（ダブルベッド2台、専用キッチン）",
-      "sourceLabel": "Booking.com"
-    },
-    {
-      "areaId": "kanagawa",
-      "cancellation": {
-        "text": "返金不可（日程変更可）"
-      },
-      "checkedAt": "2026-11-27T09:52:00+09:00",
+      "checkedAt": "2026-12-04T10:00:00+09:00",
       "conditions": {
         "adults": 4,
         "checkin": "2026-12-11",
         "checkout": "2026-12-12",
         "rooms": 1
       },
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥8,305 税・手数料込」と表示され、税込総額を確認（返金不可・日程変更可のプラン。キャンセル無料プランは￥10,382）",
-      "hotelName": "Retrospect Stay Yokohama Chinatown",
-      "id": "retrospect-stay-yokohama-chinatown-booking-20261211",
-      "location": "神奈川県横浜市中区",
-      "meal": {
-        "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
-      },
-      "planName": "（プラン名なし）",
-      "planUrl": "https://www.booking.com/hotel/jp/retrospect-stay-yokohama.ja.html?checkin=2026-12-11&checkout=2026-12-12&group_adults=4&no_rooms=1",
-      "priceBasis": "perRoomStayTaxIncluded",
-      "priceTotal": 8305,
-      "roomType": "エコノミー 4人部屋 共用バスルーム",
-      "sourceLabel": "Booking.com"
-    },
-    {
-      "areaId": "chiba",
-      "cancellation": {
-        "text": "2026年12月10日までキャンセル無料"
-      },
-      "checkedAt": "2026-11-27T09:52:00+09:00",
-      "conditions": {
-        "adults": 4,
-        "checkin": "2026-12-11",
-        "checkout": "2026-12-12",
-        "rooms": 1
-      },
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥9,000 税・手数料込」「朝食込み」と表示され、税込総額を確認",
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥9,000 税・手数料込」と表示され、税込総額9,000円を確認（朝食付き・2026年12月10日前までキャンセル無料）",
       "hotelName": "ののてる成田",
       "id": "nonoteru-narita-20261211",
       "location": "千葉県成田市",
@@ -270,142 +27,34 @@
       "planUrl": "https://www.booking.com/hotel/jp/nonoterucheng-tian-nono-teru-narita.ja.html?checkin=2026-12-11&checkout=2026-12-12&group_adults=4&no_rooms=1",
       "priceBasis": "perRoomStayTaxIncluded",
       "priceTotal": 9000,
-      "roomType": "4人部屋 ガーデンビュー",
-      "sourceLabel": "Booking.com"
-    },
-    {
-      "areaId": "chiba",
-      "cancellation": {
-        "text": "2026年12月4日までキャンセル無料"
-      },
-      "checkedAt": "2026-11-27T09:52:00+09:00",
-      "conditions": {
-        "adults": 4,
-        "checkin": "2026-12-11",
-        "checkout": "2026-12-12",
-        "rooms": 1
-      },
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥9,284 税・手数料込」と表示され、税込総額を確認",
-      "hotelName": "Narita Airport Samurai Hostel",
-      "id": "narita-airport-samurai-hostel-20261211",
-      "location": "千葉県九十九里町",
-      "meal": {
-        "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
-      },
-      "planName": "（プラン名なし）",
-      "planUrl": "https://www.booking.com/hotel/jp/naritaeapoto-samuraihosuteru.ja.html?checkin=2026-12-11&checkout=2026-12-12&group_adults=4&no_rooms=1",
-      "priceBasis": "perRoomStayTaxIncluded",
-      "priceTotal": 9284,
-      "roomType": "4人部屋 共用バスルーム",
-      "sourceLabel": "Booking.com"
-    },
-    {
-      "areaId": "chiba",
-      "cancellation": {
-        "text": "返金不可（日程変更可）"
-      },
-      "checkedAt": "2026-11-27T09:52:00+09:00",
-      "conditions": {
-        "adults": 4,
-        "checkin": "2026-12-11",
-        "checkout": "2026-12-12",
-        "rooms": 1
-      },
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥9,380 税・手数料込」と表示され、税込総額を確認",
-      "hotelName": "メゾン102号 Mason Guest House Suite 102",
-      "id": "mason-guest-house-suite-102-20261211",
-      "location": "千葉県松戸市",
-      "meal": {
-        "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
-      },
-      "planName": "（プラン名なし）",
-      "planUrl": "https://www.booking.com/hotel/jp/mason-guest-house-1f-suite-102.ja.html?checkin=2026-12-11&checkout=2026-12-12&group_adults=4&no_rooms=1",
-      "priceBasis": "perRoomStayTaxIncluded",
-      "priceTotal": 9380,
-      "roomType": "ダブルまたはツインルーム",
-      "sourceLabel": "Booking.com"
-    },
-    {
-      "areaId": "tokyo",
-      "cancellation": {
-        "text": "返金不可（日程変更可）"
-      },
-      "checkedAt": "2026-11-27T09:52:00+09:00",
-      "conditions": {
-        "adults": 4,
-        "checkin": "2026-12-11",
-        "checkout": "2026-12-12",
-        "rooms": 1
-      },
-      "evidence": "Booking.comの宿ページ料金表に「料金 ￥9,790 税・手数料込」と表示され税込総額を確認。料金表に「別 市税」の表示あり",
-      "hotelName": "ナイスホステル亀有",
-      "id": "nice-hostel-kameari-20261211",
-      "location": "東京都葛飾区",
-      "meal": {
-        "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
-      },
-      "planName": "（プラン名なし）",
-      "planUrl": "https://www.booking.com/hotel/jp/naisuhosuterugui-you.ja.html?checkin=2026-12-11&checkout=2026-12-12&group_adults=4&no_rooms=1",
-      "priceBasis": "perRoomStayTaxIncluded",
-      "priceTotal": 9790,
-      "roomType": "スタンダード 4人部屋",
+      "roomType": "エコノミー 4人部屋 共用バスルーム",
       "sourceLabel": "Booking.com"
     },
     {
       "areaId": "kanagawa",
       "cancellation": {
-        "text": "2026年12月6日までキャンセル無料"
+        "text": "2026年12月10日前までキャンセル無料、クレジットカード情報不要"
       },
-      "checkedAt": "2026-11-27T09:52:00+09:00",
+      "checkedAt": "2026-12-04T10:00:00+09:00",
       "conditions": {
         "adults": 4,
         "checkin": "2026-12-11",
         "checkout": "2026-12-12",
         "rooms": 1
       },
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥11,469 税・手数料込」と表示され、税込総額を確認",
-      "hotelName": "RetroSpect Stay Yokohama - Vacation STAY 03277v",
-      "id": "retrospect-stay-yokohama-vacation-03277v-20261211",
-      "location": "神奈川県横浜市中区",
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥9,800 税・手数料込」と表示され、税込総額9,800円を確認（素泊まり・2026年12月10日前までキャンセル無料）",
+      "hotelName": "B&B Surf Rider-ゲストハウスタイプ",
+      "id": "bb-surf-rider-20261211",
+      "location": "神奈川県鎌倉市",
       "meal": {
         "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
+        "label": "素泊まり（朝食なし）"
       },
       "planName": "（プラン名なし）",
-      "planUrl": "https://www.booking.com/hotel/jp/retrospect-stay-yokohama-vacation-stay-03277v.ja.html?checkin=2026-12-11&checkout=2026-12-12&group_adults=4&no_rooms=1",
+      "planUrl": "https://www.booking.com/hotel/jp/b-amp-b-surf-rider-er-ren-bu-wu.ja.html?checkin=2026-12-11&checkout=2026-12-12&group_adults=4&no_rooms=1",
       "priceBasis": "perRoomStayTaxIncluded",
-      "priceTotal": 11469,
-      "roomType": "スタジオ（シングルベッド4台）",
-      "sourceLabel": "Booking.com"
-    },
-    {
-      "areaId": "tokyo",
-      "cancellation": {
-        "text": "返金不可（日程変更可）"
-      },
-      "checkedAt": "2026-11-27T09:52:00+09:00",
-      "conditions": {
-        "adults": 4,
-        "checkin": "2026-12-11",
-        "checkout": "2026-12-12",
-        "rooms": 1
-      },
-      "evidence": "Booking.comの宿ページ料金表に「料金 ￥9,800 ＋税・手数料（￥3,000）」と表示され、合計￥12,800（税込）を確認",
-      "hotelName": "HOTEL LUANA in IKEBUKURO HIGASHINAGASAKI",
-      "id": "hotel-luana-ikebukuro-higashinagasaki-20261211",
-      "location": "東京都豊島区",
-      "meal": {
-        "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
-      },
-      "planName": "（プラン名なし）",
-      "planUrl": "https://www.booking.com/hotel/jp/luana-in-ikebukuro-higashinagasaki.ja.html?checkin=2026-12-11&checkout=2026-12-12&group_adults=4&no_rooms=1",
-      "priceBasis": "perRoomStayTaxIncluded",
-      "priceTotal": 12800,
-      "roomType": "スタンダード ファミリールーム（ダブルベッド2台・ソファベッド1台）",
+      "priceTotal": 9800,
+      "roomType": "4人部屋 共用バスルーム",
       "sourceLabel": "Booking.com"
     },
     {
@@ -413,68 +62,95 @@
       "cancellation": {
         "text": "返金不可"
       },
-      "checkedAt": "2026-11-27T09:52:00+09:00",
+      "checkedAt": "2026-12-04T10:00:00+09:00",
       "conditions": {
         "adults": 4,
         "checkin": "2026-12-11",
         "checkout": "2026-12-12",
         "rooms": 1
       },
-      "evidence": "Booking.comの宿ページ料金表に「料金 ￥9,072 ＋税・手数料（￥5,800）」と表示され、合計￥14,872（税込）を確認（返金不可プラン。キャンセル無料プランは￥15,304で予算超え）",
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥9,072 ＋税・手数料（￥5,800）」と表示され、税込総額14,872円を確認（素泊まり・返金不可）",
       "hotelName": "Hotel MR TOMO ATAMI 203",
-      "id": "hotel-mr-tomo-atami-203-20261211",
+      "id": "mr-tomo-atami-203-20261211",
       "location": "静岡県熱海市",
       "meal": {
         "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
+        "label": "素泊まり（食事なし）"
       },
       "planName": "（プラン名なし）",
       "planUrl": "https://www.booking.com/hotel/jp/mr-tomo-atami-203.ja.html?checkin=2026-12-11&checkout=2026-12-12&group_adults=4&no_rooms=1",
       "priceBasis": "perRoomStayTaxIncluded",
       "priceTotal": 14872,
-      "roomType": "1ベッドルーム アパートメント（ダブルベッド2台）",
+      "roomType": "1ベッドルーム アパートメント",
       "sourceLabel": "Booking.com"
     },
     {
-      "areaId": "shizuoka-east",
+      "areaId": "tokyo",
       "cancellation": {
         "text": "返金不可"
       },
-      "checkedAt": "2026-11-27T09:52:00+09:00",
+      "checkedAt": "2026-12-04T10:00:00+09:00",
       "conditions": {
         "adults": 4,
         "checkin": "2026-12-11",
         "checkout": "2026-12-12",
         "rooms": 1
       },
-      "evidence": "Booking.comの宿ページ料金表に「料金 ￥9,072 ＋税・手数料（￥5,800）」と表示され、合計￥14,872（税込）を確認（返金不可プラン。キャンセル無料プランは￥15,304で予算超え）",
-      "hotelName": "Hotel MR TOMO ATAMI 401",
-      "id": "hotel-mr-tomo-atami-401-20261211",
-      "location": "静岡県熱海市",
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥9,800 ＋税・手数料（￥1,500）」と表示され、税込総額11,300円を確認（素泊まり・返金不可）",
+      "hotelName": "HOTEL LUANA in IKEBUKURO HIGASHINAGASAKI",
+      "id": "hotel-luana-in-ikebukuro-higashinagasaki-20261211",
+      "location": "東京都豊島区",
       "meal": {
         "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
+        "label": "素泊まり（食事なし）"
       },
       "planName": "（プラン名なし）",
-      "planUrl": "https://www.booking.com/hotel/jp/mr-tomo-atami-401.ja.html?checkin=2026-12-11&checkout=2026-12-12&group_adults=4&no_rooms=1",
+      "planUrl": "https://www.booking.com/hotel/jp/luana-in-ikebukuro-higashinagasaki.ja.html?checkin=2026-12-11&checkout=2026-12-12&group_adults=4&no_rooms=1",
       "priceBasis": "perRoomStayTaxIncluded",
-      "priceTotal": 14872,
-      "roomType": "1ベッドルーム アパートメント（ダブルベッド2台、専用キッチン）",
+      "priceTotal": 11300,
+      "roomType": "4人部屋　専用バスルーム付",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "tokyo",
+      "cancellation": {
+        "text": "返金不可（2026年12月8日までに1回のみ日程変更可）"
+      },
+      "checkedAt": "2026-12-04T10:00:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2026-12-11",
+        "checkout": "2026-12-12",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥12,960 税・手数料込」と表示され、税込総額12,960円を確認（素泊まり・返金不可）。到着時にデポジット現金15,000円の表示あり",
+      "hotelName": "Toyo Shinagawa",
+      "id": "toyo-shinagawa-20261211",
+      "location": "東京都品川区",
+      "meal": {
+        "code": "none",
+        "label": "素泊まり（食事なし）"
+      },
+      "planName": "（プラン名なし）",
+      "planUrl": "https://www.booking.com/hotel/jp/toyo-shinagawa.ja.html?checkin=2026-12-11&checkout=2026-12-12&group_adults=4&no_rooms=1",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 12960,
+      "roomType": "4人部屋　バスタブ付",
       "sourceLabel": "Booking.com"
     },
     {
       "areaId": "chiba",
       "cancellation": {
-        "text": "2026年12月17日までキャンセル無料"
+        "text": "2026年12月17日前までキャンセル無料、2026年12月15日になるまでお支払い不要"
       },
-      "checkedAt": "2026-11-27T09:56:00+09:00",
+      "checkedAt": "2026-12-04T10:00:00+09:00",
       "conditions": {
         "adults": 4,
         "checkin": "2026-12-18",
         "checkout": "2026-12-19",
         "rooms": 1
       },
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥9,000 税・手数料込」「朝食込み」と表示され、税込総額を確認",
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥9,000 税・手数料込」と表示され、税込総額9,000円を確認（朝食付き・2026年12月17日前までキャンセル無料）",
       "hotelName": "ののてる成田",
       "id": "nonoteru-narita-20261218",
       "location": "千葉県成田市",
@@ -490,435 +166,138 @@
       "sourceLabel": "Booking.com"
     },
     {
-      "areaId": "chiba",
-      "cancellation": {
-        "text": "2026年12月11日までキャンセル無料"
-      },
-      "checkedAt": "2026-11-27T09:56:00+09:00",
-      "conditions": {
-        "adults": 4,
-        "checkin": "2026-12-18",
-        "checkout": "2026-12-19",
-        "rooms": 1
-      },
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥9,284 税・手数料込」と表示され、税込総額を確認",
-      "hotelName": "Narita Airport Samurai Hostel",
-      "id": "narita-airport-samurai-hostel-20261218",
-      "location": "千葉県九十九里町",
-      "meal": {
-        "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
-      },
-      "planName": "（プラン名なし）",
-      "planUrl": "https://www.booking.com/hotel/jp/naritaeapoto-samuraihosuteru.ja.html?checkin=2026-12-18&checkout=2026-12-19&group_adults=4&no_rooms=1",
-      "priceBasis": "perRoomStayTaxIncluded",
-      "priceTotal": 9284,
-      "roomType": "4人部屋 共用バスルーム",
-      "sourceLabel": "Booking.com"
-    },
-    {
-      "areaId": "chiba",
-      "cancellation": {
-        "text": "返金不可（日程変更可）"
-      },
-      "checkedAt": "2026-11-27T09:56:00+09:00",
-      "conditions": {
-        "adults": 4,
-        "checkin": "2026-12-18",
-        "checkout": "2026-12-19",
-        "rooms": 1
-      },
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥9,380 税・手数料込」と表示され、税込総額を確認",
-      "hotelName": "メゾン102号 Mason Guest House Suite 102",
-      "id": "mason-guest-house-suite-102-20261218",
-      "location": "千葉県松戸市",
-      "meal": {
-        "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
-      },
-      "planName": "（プラン名なし）",
-      "planUrl": "https://www.booking.com/hotel/jp/mason-guest-house-1f-suite-102.ja.html?checkin=2026-12-18&checkout=2026-12-19&group_adults=4&no_rooms=1",
-      "priceBasis": "perRoomStayTaxIncluded",
-      "priceTotal": 9380,
-      "roomType": "ダブルまたはツインルーム",
-      "sourceLabel": "Booking.com"
-    },
-    {
-      "areaId": "tokyo",
-      "cancellation": {
-        "text": "返金不可（日程変更可）"
-      },
-      "checkedAt": "2026-11-27T09:56:00+09:00",
-      "conditions": {
-        "adults": 4,
-        "checkin": "2026-12-18",
-        "checkout": "2026-12-19",
-        "rooms": 1
-      },
-      "evidence": "Booking.comの宿ページ料金表に「料金 ￥9,790 税・手数料込」と表示され税込総額を確認。料金表に「別 市税」の表示あり",
-      "hotelName": "ナイスホステル亀有",
-      "id": "nice-hostel-kameari-20261218",
-      "location": "東京都葛飾区",
-      "meal": {
-        "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
-      },
-      "planName": "（プラン名なし）",
-      "planUrl": "https://www.booking.com/hotel/jp/naisuhosuterugui-you.ja.html?checkin=2026-12-18&checkout=2026-12-19&group_adults=4&no_rooms=1",
-      "priceBasis": "perRoomStayTaxIncluded",
-      "priceTotal": 9790,
-      "roomType": "スタンダード 4人部屋",
-      "sourceLabel": "Booking.com"
-    },
-    {
       "areaId": "kanagawa",
       "cancellation": {
-        "text": "返金不可（日程変更可）"
+        "text": "返金不可（2026年12月11日までに1回のみ日程変更可）"
       },
-      "checkedAt": "2026-11-27T09:56:00+09:00",
+      "checkedAt": "2026-12-04T10:00:00+09:00",
       "conditions": {
         "adults": 4,
         "checkin": "2026-12-18",
         "checkout": "2026-12-19",
         "rooms": 1
       },
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥10,680 税・手数料込」と表示され、税込総額を確認（返金不可・日程変更可のプラン。キャンセル無料プランは￥13,350）",
-      "hotelName": "Retrospect Stay Yokohama Chinatown",
-      "id": "retrospect-stay-yokohama-chinatown-booking-20261218",
-      "location": "神奈川県横浜市中区",
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥12,000 税・手数料込」と表示され、税込総額12,000円を確認（素泊まり・返金不可）",
+      "hotelName": "SAMURAI Base",
+      "id": "samurai-base-20261218",
+      "location": "神奈川県箱根町",
       "meal": {
         "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
+        "label": "素泊まり（食事なし）"
       },
       "planName": "（プラン名なし）",
-      "planUrl": "https://www.booking.com/hotel/jp/retrospect-stay-yokohama.ja.html?checkin=2026-12-18&checkout=2026-12-19&group_adults=4&no_rooms=1",
+      "planUrl": "https://www.booking.com/hotel/jp/samurai-base.ja.html?checkin=2026-12-18&checkout=2026-12-19&group_adults=4&no_rooms=1",
       "priceBasis": "perRoomStayTaxIncluded",
-      "priceTotal": 10680,
-      "roomType": "エコノミー 4人部屋 共用バスルーム",
-      "sourceLabel": "Booking.com"
-    },
-    {
-      "areaId": "tokyo",
-      "cancellation": {
-        "text": "返金不可"
-      },
-      "checkedAt": "2026-11-27T09:56:00+09:00",
-      "conditions": {
-        "adults": 4,
-        "checkin": "2026-12-18",
-        "checkout": "2026-12-19",
-        "rooms": 1
-      },
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥11,790 税・手数料込」と表示され、税込総額を確認（返金不可プラン。キャンセル無料プランは￥13,100）。料金表に「別 市税」の表示あり",
-      "hotelName": "東京SA旅館",
-      "id": "tokyo-sa-ryokan-20261218",
-      "location": "東京都台東区",
-      "meal": {
-        "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
-      },
-      "planName": "（プラン名なし）",
-      "planUrl": "https://www.booking.com/hotel/jp/tokyo-sa-ryokan.ja.html?checkin=2026-12-18&checkout=2026-12-19&group_adults=4&no_rooms=1",
-      "priceBasis": "perRoomStayTaxIncluded",
-      "priceTotal": 11790,
-      "roomType": "4人部屋 共用バスルーム（二段ベッド2台）",
+      "priceTotal": 12000,
+      "roomType": "1ベッドルーム アパートメント",
       "sourceLabel": "Booking.com"
     },
     {
       "areaId": "shizuoka-east",
       "cancellation": {
-        "text": "2026年12月4日までキャンセル無料"
+        "text": "返金不可"
       },
-      "checkedAt": "2026-11-27T09:56:00+09:00",
+      "checkedAt": "2026-12-04T10:00:00+09:00",
       "conditions": {
         "adults": 4,
         "checkin": "2026-12-18",
         "checkout": "2026-12-19",
         "rooms": 1
       },
-      "evidence": "Booking.comの宿ページ料金表に「料金 ￥9,072 ＋税・手数料（￥5,800）」と表示され、合計￥14,872（税込）を確認（キャンセル無料プラン。もう一つの大人4名プランは￥15,304で予算超え）",
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥9,072 ＋税・手数料（￥5,800）」と表示され、税込総額14,872円を確認（素泊まり・返金不可）",
       "hotelName": "Hotel MR TOMO ATAMI 203",
-      "id": "hotel-mr-tomo-atami-203-20261218",
+      "id": "mr-tomo-atami-203-20261218",
       "location": "静岡県熱海市",
       "meal": {
         "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
+        "label": "素泊まり（食事なし）"
       },
       "planName": "（プラン名なし）",
       "planUrl": "https://www.booking.com/hotel/jp/mr-tomo-atami-203.ja.html?checkin=2026-12-18&checkout=2026-12-19&group_adults=4&no_rooms=1",
       "priceBasis": "perRoomStayTaxIncluded",
       "priceTotal": 14872,
-      "roomType": "1ベッドルーム アパートメント（ダブルベッド2台）",
+      "roomType": "1ベッドルーム アパートメント",
       "sourceLabel": "Booking.com"
     },
     {
-      "areaId": "shizuoka-east",
+      "areaId": "tokyo",
       "cancellation": {
-        "text": "2026年12月4日までキャンセル無料"
+        "text": "返金不可（オンライン決済で全額予約時に請求）"
       },
-      "checkedAt": "2026-11-27T09:56:00+09:00",
+      "checkedAt": "2026-12-04T10:00:00+09:00",
       "conditions": {
         "adults": 4,
         "checkin": "2026-12-18",
         "checkout": "2026-12-19",
         "rooms": 1
       },
-      "evidence": "Booking.comの宿ページ料金表に「料金 ￥9,072 ＋税・手数料（￥5,800）」と表示され、合計￥14,872（税込）を確認",
-      "hotelName": "Hotel MR TOMO ATAMI 401",
-      "id": "hotel-mr-tomo-atami-401-20261218",
-      "location": "静岡県熱海市",
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥6,210 ＋税・手数料（￥4,000）」と表示され、税込総額10,210円を確認（素泊まり・返金不可）",
+      "hotelName": "Plaza de La Brea",
+      "id": "plaza-de-la-brea-20261218",
+      "location": "東京都豊島区",
       "meal": {
         "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
+        "label": "素泊まり（食事なし）"
       },
       "planName": "（プラン名なし）",
-      "planUrl": "https://www.booking.com/hotel/jp/mr-tomo-atami-401.ja.html?checkin=2026-12-18&checkout=2026-12-19&group_adults=4&no_rooms=1",
+      "planUrl": "https://www.booking.com/hotel/jp/plaza-de-la-brea-tokyo.ja.html?checkin=2026-12-18&checkout=2026-12-19&group_adults=4&no_rooms=1",
       "priceBasis": "perRoomStayTaxIncluded",
-      "priceTotal": 14872,
-      "roomType": "1ベッドルーム アパートメント（ダブルベッド2台、専用キッチン）",
+      "priceTotal": 10210,
+      "roomType": "ロフト",
       "sourceLabel": "Booking.com"
     },
     {
       "areaId": "chiba",
       "cancellation": {
-        "text": "返金不可（日程変更可）"
+        "text": "2026年12月24日前までキャンセル無料、2026年12月22日になるまでお支払い不要"
       },
-      "checkedAt": "2026-11-27T10:00:00+09:00",
+      "checkedAt": "2026-12-04T10:00:00+09:00",
       "conditions": {
         "adults": 4,
         "checkin": "2026-12-25",
         "checkout": "2026-12-26",
         "rooms": 1
       },
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥9,380 税・手数料込」と表示され、税込総額を確認",
-      "hotelName": "メゾン102号 Mason Guest House Suite 102",
-      "id": "mason-guest-house-suite-102-20261225",
-      "location": "千葉県松戸市",
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥9,000 税・手数料込」と表示され、税込総額9,000円を確認（朝食付き・2026年12月24日前までキャンセル無料）",
+      "hotelName": "ののてる成田",
+      "id": "nonoteru-narita-20261225",
+      "location": "千葉県成田市",
       "meal": {
-        "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
+        "code": "breakfast",
+        "label": "朝食付き（宿泊料金に含まれます）"
       },
       "planName": "（プラン名なし）",
-      "planUrl": "https://www.booking.com/hotel/jp/mason-guest-house-1f-suite-102.ja.html?checkin=2026-12-25&checkout=2026-12-26&group_adults=4&no_rooms=1",
+      "planUrl": "https://www.booking.com/hotel/jp/nonoterucheng-tian-nono-teru-narita.ja.html?checkin=2026-12-25&checkout=2026-12-26&group_adults=4&no_rooms=1",
       "priceBasis": "perRoomStayTaxIncluded",
-      "priceTotal": 9380,
-      "roomType": "ダブルまたはツインルーム",
-      "sourceLabel": "Booking.com"
-    },
-    {
-      "areaId": "tokyo",
-      "cancellation": {
-        "text": "返金不可（日程変更可）"
-      },
-      "checkedAt": "2026-11-27T10:00:00+09:00",
-      "conditions": {
-        "adults": 4,
-        "checkin": "2026-12-25",
-        "checkout": "2026-12-26",
-        "rooms": 1
-      },
-      "evidence": "Booking.comの宿ページ料金表に「料金 ￥9,790 税・手数料込」と表示され税込総額を確認。料金表に「別 市税」の表示あり",
-      "hotelName": "ナイスホステル亀有",
-      "id": "nice-hostel-kameari-20261225",
-      "location": "東京都葛飾区",
-      "meal": {
-        "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
-      },
-      "planName": "（プラン名なし）",
-      "planUrl": "https://www.booking.com/hotel/jp/naisuhosuterugui-you.ja.html?checkin=2026-12-25&checkout=2026-12-26&group_adults=4&no_rooms=1",
-      "priceBasis": "perRoomStayTaxIncluded",
-      "priceTotal": 9790,
-      "roomType": "スタンダード 4人部屋",
-      "sourceLabel": "Booking.com"
-    },
-    {
-      "areaId": "kanagawa",
-      "cancellation": {
-        "text": "2026年12月24日までキャンセル無料"
-      },
-      "checkedAt": "2026-11-27T10:00:00+09:00",
-      "conditions": {
-        "adults": 4,
-        "checkin": "2026-12-25",
-        "checkout": "2026-12-26",
-        "rooms": 1
-      },
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥11,684 税・手数料込」と表示され、税込総額を確認（ForthCabin-Mixed、4人用・男女共用）。料金表に「別 市税」の表示あり",
-      "hotelName": "グローバルキャビン横浜中華街 (ドーミーインチェーン)",
-      "id": "global-cabin-yokohama-chukagai-20261225",
-      "location": "神奈川県横浜市中区",
-      "meal": {
-        "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
-      },
-      "planName": "（プラン名なし）",
-      "planUrl": "https://www.booking.com/hotel/jp/global-cabin-yokohama-chukagai.ja.html?checkin=2026-12-25&checkout=2026-12-26&group_adults=4&no_rooms=1",
-      "priceBasis": "perRoomStayTaxIncluded",
-      "priceTotal": 11684,
-      "roomType": "ForthCabin-Mixed（キャビン1室、シングルベッド4台）",
-      "sourceLabel": "Booking.com"
-    },
-    {
-      "areaId": "tokyo",
-      "cancellation": {
-        "text": "返金不可（日程変更可）"
-      },
-      "checkedAt": "2026-11-27T10:00:00+09:00",
-      "conditions": {
-        "adults": 4,
-        "checkin": "2026-12-25",
-        "checkout": "2026-12-26",
-        "rooms": 1
-      },
-      "evidence": "Booking.comの宿ページ料金表に「料金 ￥9,000 ＋税・手数料（￥5,500）」と表示され、合計￥14,500（税込）を確認（返金不可プラン。キャンセル無料プランは￥17,313で予算超え）",
-      "hotelName": "Wise Park Mukojima",
-      "id": "wise-park-mukojima-20261225",
-      "location": "東京都墨田区",
-      "meal": {
-        "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
-      },
-      "planName": "（プラン名なし）",
-      "planUrl": "https://www.booking.com/hotel/jp/waizupakuxiang-dao.ja.html?checkin=2026-12-25&checkout=2026-12-26&group_adults=4&no_rooms=1",
-      "priceBasis": "perRoomStayTaxIncluded",
-      "priceTotal": 14500,
-      "roomType": "1ベッドルーム アパートメント（ダブルベッド2台・布団1組）",
-      "sourceLabel": "Booking.com"
-    },
-    {
-      "areaId": "tokyo",
-      "cancellation": {
-        "text": "2026年12月24日までキャンセル無料"
-      },
-      "checkedAt": "2026-11-27T10:00:00+09:00",
-      "conditions": {
-        "adults": 4,
-        "checkin": "2026-12-25",
-        "checkout": "2026-12-26",
-        "rooms": 1
-      },
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥15,000 税・手数料込」と表示され、税込総額を確認（上限15,000円ちょうど）",
-      "hotelName": "Friendly Hotel Business新規ホテル",
-      "id": "friendly-hotel-business-20261225",
-      "location": "東京都葛飾区",
-      "meal": {
-        "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
-      },
-      "planName": "（プラン名なし）",
-      "planUrl": "https://www.booking.com/hotel/jp/friendy-business-xin-gui-hoteru2ge-yin.ja.html?checkin=2026-12-25&checkout=2026-12-26&group_adults=4&no_rooms=1",
-      "priceBasis": "perRoomStayTaxIncluded",
-      "priceTotal": 15000,
-      "roomType": "2ベッドルーム アパートメント（クイーンベッド2台）",
-      "sourceLabel": "Booking.com"
-    },
-    {
-      "areaId": "chiba",
-      "cancellation": {
-        "text": "返金不可（日程変更可）"
-      },
-      "checkedAt": "2026-11-27T10:02:00+09:00",
-      "conditions": {
-        "adults": 4,
-        "checkin": "2027-01-01",
-        "checkout": "2027-01-02",
-        "rooms": 1
-      },
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥9,380 税・手数料込」と表示され、税込総額を確認",
-      "hotelName": "メゾン102号 Mason Guest House Suite 102",
-      "id": "mason-guest-house-suite-102-20270101",
-      "location": "千葉県松戸市",
-      "meal": {
-        "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
-      },
-      "planName": "（プラン名なし）",
-      "planUrl": "https://www.booking.com/hotel/jp/mason-guest-house-1f-suite-102.ja.html?checkin=2027-01-01&checkout=2027-01-02&group_adults=4&no_rooms=1",
-      "priceBasis": "perRoomStayTaxIncluded",
-      "priceTotal": 9380,
-      "roomType": "ダブルまたはツインルーム（シングル1台、ダブル1台、布団2組）",
-      "sourceLabel": "Booking.com"
-    },
-    {
-      "areaId": "tokyo",
-      "cancellation": {
-        "text": "返金不可（日程変更可）"
-      },
-      "checkedAt": "2026-11-27T10:02:00+09:00",
-      "conditions": {
-        "adults": 4,
-        "checkin": "2027-01-01",
-        "checkout": "2027-01-02",
-        "rooms": 1
-      },
-      "evidence": "Booking.comの宿ページ料金表に「料金 ￥11,776 ＋税・手数料（￥3,000）」と表示され、合計￥14,776（税込）を確認",
-      "hotelName": "MIYAVI hotel",
-      "id": "miyavi-hotel-20270101",
-      "location": "東京都台東区",
-      "meal": {
-        "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
-      },
-      "planName": "（プラン名なし）",
-      "planUrl": "https://www.booking.com/hotel/jp/miyavi.ja.html?checkin=2027-01-01&checkout=2027-01-02&group_adults=4&no_rooms=1",
-      "priceBasis": "perRoomStayTaxIncluded",
-      "priceTotal": 14776,
-      "roomType": "ダブルルーム 専用バスルーム付（34㎡、布団4組）",
-      "sourceLabel": "Booking.com"
-    },
-    {
-      "areaId": "kanagawa",
-      "cancellation": {
-        "text": "2027年1月5日までキャンセル無料（2027年1月3日まで支払い不要）"
-      },
-      "checkedAt": "2026-11-27T10:05:00+09:00",
-      "conditions": {
-        "adults": 4,
-        "checkin": "2027-01-08",
-        "checkout": "2027-01-09",
-        "rooms": 1
-      },
-      "evidence": "Booking.comの宿ページに「料金 ￥6,600 税・手数料込」「2027年1月5日前までキャンセル無料」と表示され、大人4名・1部屋の税込総額を確認",
-      "hotelName": "HOTEL I/S",
-      "id": "hotel-is-yokohama-20270108",
-      "location": "神奈川県横浜市中区",
-      "meal": {
-        "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
-      },
-      "planName": "（プラン名なし）",
-      "planUrl": "https://www.booking.com/hotel/jp/hoteruaiesu.ja.html?checkin=2027-01-08&checkout=2027-01-09&group_adults=4&no_rooms=1",
-      "priceBasis": "perRoomStayTaxIncluded",
-      "priceTotal": 6600,
-      "roomType": "4人部屋 バスタブ付",
-      "sourceLabel": "Booking.com"
-    },
-    {
-      "areaId": "kanagawa",
-      "cancellation": {
-        "text": "返金不可（日程変更可）"
-      },
-      "checkedAt": "2026-11-27T10:05:00+09:00",
-      "conditions": {
-        "adults": 4,
-        "checkin": "2027-01-08",
-        "checkout": "2027-01-09",
-        "rooms": 1
-      },
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥8,043 税・手数料込」と表示され、税込総額を確認（返金不可・日程変更可のプラン。キャンセル無料プランは￥10,724）",
-      "hotelName": "Retrospect Stay Yokohama Chinatown",
-      "id": "retrospect-stay-yokohama-chinatown-booking-20270108",
-      "location": "神奈川県横浜市中区",
-      "meal": {
-        "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
-      },
-      "planName": "（プラン名なし）",
-      "planUrl": "https://www.booking.com/hotel/jp/retrospect-stay-yokohama.ja.html?checkin=2027-01-08&checkout=2027-01-09&group_adults=4&no_rooms=1",
-      "priceBasis": "perRoomStayTaxIncluded",
-      "priceTotal": 8043,
+      "priceTotal": 9000,
       "roomType": "エコノミー 4人部屋 共用バスルーム",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "kanagawa",
+      "cancellation": {
+        "text": "2026年12月22日前までキャンセル無料、2026年12月20日になるまでお支払い不要"
+      },
+      "checkedAt": "2026-12-04T10:00:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2026-12-25",
+        "checkout": "2026-12-26",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥13,900 税・手数料込」と表示され、税込総額13,900円を確認（素泊まり・2026年12月22日前までキャンセル無料）",
+      "hotelName": "旅心飯店",
+      "id": "luxin-fandian-20261225",
+      "location": "神奈川県鎌倉市",
+      "meal": {
+        "code": "none",
+        "label": "素泊まり（食事なし）"
+      },
+      "planName": "（プラン名なし）",
+      "planUrl": "https://www.booking.com/hotel/jp/lu-xin-fan-dian.ja.html?checkin=2026-12-25&checkout=2026-12-26&group_adults=4&no_rooms=1",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 13900,
+      "roomType": "4人部屋",
       "sourceLabel": "Booking.com"
     },
     {
@@ -926,101 +305,155 @@
       "cancellation": {
         "text": "返金不可"
       },
-      "checkedAt": "2026-11-27T10:05:00+09:00",
+      "checkedAt": "2026-12-04T10:00:00+09:00",
       "conditions": {
         "adults": 4,
-        "checkin": "2027-01-08",
-        "checkout": "2027-01-09",
+        "checkin": "2026-12-25",
+        "checkout": "2026-12-26",
         "rooms": 1
       },
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥9,520 税・手数料込」と表示され、税込総額を確認（返金不可プラン。キャンセル無料プランは￥11,200）。料金表に「別 市税」の表示あり",
-      "hotelName": "東京SA旅館",
-      "id": "tokyo-sa-ryokan-20270108",
-      "location": "東京都台東区",
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥12,000 ＋税・手数料（￥1,500）」と表示され、税込総額13,500円を確認（素泊まり・返金不可）",
+      "hotelName": "HOTEL LUANA in IKEBUKURO HIGASHINAGASAKI",
+      "id": "hotel-luana-in-ikebukuro-higashinagasaki-20261225",
+      "location": "東京都豊島区",
       "meal": {
         "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
+        "label": "素泊まり（食事なし）"
       },
       "planName": "（プラン名なし）",
-      "planUrl": "https://www.booking.com/hotel/jp/tokyo-sa-ryokan.ja.html?checkin=2027-01-08&checkout=2027-01-09&group_adults=4&no_rooms=1",
+      "planUrl": "https://www.booking.com/hotel/jp/luana-in-ikebukuro-higashinagasaki.ja.html?checkin=2026-12-25&checkout=2026-12-26&group_adults=4&no_rooms=1",
       "priceBasis": "perRoomStayTaxIncluded",
-      "priceTotal": 9520,
-      "roomType": "4人部屋 共用バスルーム",
+      "priceTotal": 13500,
+      "roomType": "4人部屋　専用バスルーム付",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "chiba",
+      "cancellation": {
+        "text": "2026年12月31日前までキャンセル無料、2026年12月29日になるまでお支払い不要"
+      },
+      "checkedAt": "2026-12-04T10:00:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-01-01",
+        "checkout": "2027-01-02",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥9,000 税・手数料込」と表示され、税込総額9,000円を確認（朝食付き・2026年12月31日前までキャンセル無料）",
+      "hotelName": "ののてる成田",
+      "id": "nonoteru-narita-20270101",
+      "location": "千葉県成田市",
+      "meal": {
+        "code": "breakfast",
+        "label": "朝食付き（宿泊料金に含まれます）"
+      },
+      "planName": "（プラン名なし）",
+      "planUrl": "https://www.booking.com/hotel/jp/nonoterucheng-tian-nono-teru-narita.ja.html?checkin=2027-01-01&checkout=2027-01-02&group_adults=4&no_rooms=1",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 9000,
+      "roomType": "4人部屋 ガーデンビュー",
       "sourceLabel": "Booking.com"
     },
     {
       "areaId": "tokyo",
       "cancellation": {
-        "text": "返金不可（日程変更可）"
+        "text": "返金不可"
       },
-      "checkedAt": "2026-11-27T10:05:00+09:00",
+      "checkedAt": "2026-12-04T10:00:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-01-01",
+        "checkout": "2027-01-02",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥14,985 税・手数料込」と表示され、税込総額14,985円を確認（素泊まり・返金不可）",
+      "hotelName": "The Art House gallery P",
+      "id": "the-art-house-gallery-p-20270101",
+      "location": "東京都文京区",
+      "meal": {
+        "code": "none",
+        "label": "素泊まり（食事なし）"
+      },
+      "planName": "（プラン名なし）",
+      "planUrl": "https://www.booking.com/hotel/jp/the-art-house-gallery-p.ja.html?checkin=2027-01-01&checkout=2027-01-02&group_adults=4&no_rooms=1",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 14985,
+      "roomType": "1ベッドルーム アパートメント",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "chiba",
+      "cancellation": {
+        "text": "2027年1月7日前までキャンセル無料、2027年1月5日になるまでお支払い不要"
+      },
+      "checkedAt": "2026-12-04T10:00:00+09:00",
       "conditions": {
         "adults": 4,
         "checkin": "2027-01-08",
         "checkout": "2027-01-09",
         "rooms": 1
       },
-      "evidence": "Booking.comの宿ページ料金表に「料金 ￥9,790 税・手数料込」と表示され税込総額を確認。料金表に「別 市税」の表示あり",
-      "hotelName": "ナイスホステル亀有",
-      "id": "nice-hostel-kameari-20270108",
-      "location": "東京都葛飾区",
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥9,000 税・手数料込」と表示され、税込総額9,000円を確認（朝食付き・2027年1月7日前までキャンセル無料）",
+      "hotelName": "ののてる成田",
+      "id": "nonoteru-narita-20270108",
+      "location": "千葉県成田市",
       "meal": {
-        "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
+        "code": "breakfast",
+        "label": "朝食付き（宿泊料金に含まれます）"
       },
       "planName": "（プラン名なし）",
-      "planUrl": "https://www.booking.com/hotel/jp/naisuhosuterugui-you.ja.html?checkin=2027-01-08&checkout=2027-01-09&group_adults=4&no_rooms=1",
+      "planUrl": "https://www.booking.com/hotel/jp/nonoterucheng-tian-nono-teru-narita.ja.html?checkin=2027-01-08&checkout=2027-01-09&group_adults=4&no_rooms=1",
       "priceBasis": "perRoomStayTaxIncluded",
-      "priceTotal": 9790,
-      "roomType": "スタンダード 4人部屋",
+      "priceTotal": 9000,
+      "roomType": "4人部屋 ガーデンビュー",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "kanagawa",
+      "cancellation": {
+        "text": "2027年1月5日前までキャンセル無料、2027年1月3日になるまでお支払い不要"
+      },
+      "checkedAt": "2026-12-04T10:00:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-01-08",
+        "checkout": "2027-01-09",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥6,600 税・手数料込」と表示され、税込総額6,600円を確認（素泊まり・2027年1月5日前までキャンセル無料）",
+      "hotelName": "HOTEL I/S",
+      "id": "hotel-is-20270108",
+      "location": "神奈川県横浜市中区",
+      "meal": {
+        "code": "none",
+        "label": "素泊まり（食事なし）"
+      },
+      "planName": "（プラン名なし）",
+      "planUrl": "https://www.booking.com/hotel/jp/hoteruaiesu.ja.html?checkin=2027-01-08&checkout=2027-01-09&group_adults=4&no_rooms=1",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 6600,
+      "roomType": "4人部屋　バスタブ付",
       "sourceLabel": "Booking.com"
     },
     {
       "areaId": "shizuoka-east",
       "cancellation": {
-        "text": "2026年12月25日までキャンセル無料"
+        "text": "2026年12月25日前までキャンセル無料、2026年12月23日になるまでお支払い不要"
       },
-      "checkedAt": "2026-11-27T10:05:00+09:00",
+      "checkedAt": "2026-12-04T10:00:00+09:00",
       "conditions": {
         "adults": 4,
         "checkin": "2027-01-08",
         "checkout": "2027-01-09",
         "rooms": 1
       },
-      "evidence": "Booking.comの宿ページ料金表に「料金 ￥9,072 ＋税・手数料（￥5,800）」と表示され、合計￥14,872（税込）を確認（キャンセル無料プラン。もう一つの大人4名プランは￥15,304で予算超え）",
-      "hotelName": "Hotel MR TOMO ATAMI 401",
-      "id": "hotel-mr-tomo-atami-401-20270108",
-      "location": "静岡県熱海市",
-      "meal": {
-        "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
-      },
-      "planName": "（プラン名なし）",
-      "planUrl": "https://www.booking.com/hotel/jp/mr-tomo-atami-401.ja.html?checkin=2027-01-08&checkout=2027-01-09&group_adults=4&no_rooms=1",
-      "priceBasis": "perRoomStayTaxIncluded",
-      "priceTotal": 14872,
-      "roomType": "1ベッドルーム アパートメント（ダブルベッド2台、専用キッチン）",
-      "sourceLabel": "Booking.com"
-    },
-    {
-      "areaId": "shizuoka-east",
-      "cancellation": {
-        "text": "2026年12月25日までキャンセル無料"
-      },
-      "checkedAt": "2026-11-27T10:05:00+09:00",
-      "conditions": {
-        "adults": 4,
-        "checkin": "2027-01-08",
-        "checkout": "2027-01-09",
-        "rooms": 1
-      },
-      "evidence": "Booking.comの宿ページ料金表に「料金 ￥9,072 ＋税・手数料（￥5,800）」と表示され、合計￥14,872（税込）を確認",
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥9,072 ＋税・手数料（￥5,800）」と表示され、税込総額14,872円を確認（素泊まり・2026年12月25日前までキャンセル無料）",
       "hotelName": "Hotel MR TOMO ATAMI 201",
-      "id": "hotel-mr-tomo-atami-201-20270108",
+      "id": "mr-tomo-atami-201-20270108",
       "location": "静岡県熱海市",
       "meal": {
         "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
+        "label": "素泊まり（食事なし）"
       },
       "planName": "（プラン名なし）",
       "planUrl": "https://www.booking.com/hotel/jp/mr-tomo-atami-201.ja.html?checkin=2027-01-08&checkout=2027-01-09&group_adults=4&no_rooms=1",
@@ -1030,57 +463,111 @@
       "sourceLabel": "Booking.com"
     },
     {
-      "areaId": "kanagawa",
+      "areaId": "tokyo",
       "cancellation": {
-        "text": "2027年1月12日までキャンセル無料（2027年1月10日まで支払い不要）"
+        "text": "一部返金可（キャンセルは宿泊料金の50%を請求、ノーショーは100%請求）"
       },
-      "checkedAt": "2026-11-27T10:07:00+09:00",
+      "checkedAt": "2026-12-04T10:00:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-01-08",
+        "checkout": "2027-01-09",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥5,852 ＋税・手数料（￥4,085）」と表示され、税込総額9,937円を確認（素泊まり・一部返金可）。デポジット20,000円の表示あり",
+      "hotelName": "Kohoku Apartment",
+      "id": "kohoku-apartment-20270108",
+      "location": "東京都足立区",
+      "meal": {
+        "code": "none",
+        "label": "素泊まり（食事なし）"
+      },
+      "planName": "（プラン名なし）",
+      "planUrl": "https://www.booking.com/hotel/jp/kohoku-apartment.ja.html?checkin=2027-01-08&checkout=2027-01-09&group_adults=4&no_rooms=1",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 9937,
+      "roomType": "スタンダード 4人部屋",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "chiba",
+      "cancellation": {
+        "text": "2027年1月14日前までキャンセル無料、2027年1月12日になるまでお支払い不要"
+      },
+      "checkedAt": "2026-12-04T10:00:00+09:00",
       "conditions": {
         "adults": 4,
         "checkin": "2027-01-15",
         "checkout": "2027-01-16",
         "rooms": 1
       },
-      "evidence": "Booking.comの宿ページに「料金 ￥6,600 税・手数料込」「2027年1月12日前までキャンセル無料」と表示され、大人4名・1部屋の税込総額を確認",
-      "hotelName": "HOTEL I/S",
-      "id": "hotel-is-yokohama-20270115",
-      "location": "神奈川県横浜市中区",
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥9,000 税・手数料込」と表示され、税込総額9,000円を確認（朝食付き・2027年1月14日前までキャンセル無料）",
+      "hotelName": "ののてる成田",
+      "id": "nonoteru-narita-20270115",
+      "location": "千葉県成田市",
       "meal": {
-        "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
+        "code": "breakfast",
+        "label": "朝食付き（宿泊料金に含まれます）"
       },
       "planName": "（プラン名なし）",
-      "planUrl": "https://www.booking.com/hotel/jp/hoteruaiesu.ja.html?checkin=2027-01-15&checkout=2027-01-16&group_adults=4&no_rooms=1",
+      "planUrl": "https://www.booking.com/hotel/jp/nonoterucheng-tian-nono-teru-narita.ja.html?checkin=2027-01-15&checkout=2027-01-16&group_adults=4&no_rooms=1",
       "priceBasis": "perRoomStayTaxIncluded",
-      "priceTotal": 6600,
-      "roomType": "4人部屋 バスタブ付",
+      "priceTotal": 9000,
+      "roomType": "4人部屋 ガーデンビュー",
       "sourceLabel": "Booking.com"
     },
     {
       "areaId": "kanagawa",
       "cancellation": {
-        "text": "返金不可（日程変更可）"
+        "text": "2027年1月12日前までキャンセル無料、2027年1月10日になるまでお支払い不要"
       },
-      "checkedAt": "2026-11-27T10:07:00+09:00",
+      "checkedAt": "2026-12-04T10:00:00+09:00",
       "conditions": {
         "adults": 4,
         "checkin": "2027-01-15",
         "checkout": "2027-01-16",
         "rooms": 1
       },
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥7,196 税・手数料込」と表示され、税込総額を確認（返金不可・日程変更可のプラン。キャンセル無料プランは￥9,595）",
-      "hotelName": "Retrospect Stay Yokohama Chinatown",
-      "id": "retrospect-stay-yokohama-chinatown-booking-20270115",
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥6,600 税・手数料込」と表示され、税込総額6,600円を確認（素泊まり・2027年1月12日前までキャンセル無料）",
+      "hotelName": "HOTEL I/S",
+      "id": "hotel-is-20270115",
       "location": "神奈川県横浜市中区",
       "meal": {
         "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
+        "label": "素泊まり（食事なし）"
       },
       "planName": "（プラン名なし）",
-      "planUrl": "https://www.booking.com/hotel/jp/retrospect-stay-yokohama.ja.html?checkin=2027-01-15&checkout=2027-01-16&group_adults=4&no_rooms=1",
+      "planUrl": "https://www.booking.com/hotel/jp/hoteruaiesu.ja.html?checkin=2027-01-15&checkout=2027-01-16&group_adults=4&no_rooms=1",
       "priceBasis": "perRoomStayTaxIncluded",
-      "priceTotal": 7196,
-      "roomType": "エコノミー 4人部屋 共用バスルーム",
+      "priceTotal": 6600,
+      "roomType": "4人部屋　バスタブ付",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "shizuoka-east",
+      "cancellation": {
+        "text": "2027年1月1日前までキャンセル無料、2026年12月30日になるまでお支払い不要"
+      },
+      "checkedAt": "2026-12-04T10:00:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-01-15",
+        "checkout": "2027-01-16",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥9,072 ＋税・手数料（￥5,800）」と表示され、税込総額14,872円を確認（素泊まり・2027年1月1日前までキャンセル無料）",
+      "hotelName": "Hotel MR TOMO ATAMI 203",
+      "id": "mr-tomo-atami-203-20270115",
+      "location": "静岡県熱海市",
+      "meal": {
+        "code": "none",
+        "label": "素泊まり（食事なし）"
+      },
+      "planName": "（プラン名なし）",
+      "planUrl": "https://www.booking.com/hotel/jp/mr-tomo-atami-203.ja.html?checkin=2027-01-15&checkout=2027-01-16&group_adults=4&no_rooms=1",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 14872,
+      "roomType": "1ベッドルーム アパートメント",
       "sourceLabel": "Booking.com"
     },
     {
@@ -1088,20 +575,20 @@
       "cancellation": {
         "text": "返金不可"
       },
-      "checkedAt": "2026-11-27T10:07:00+09:00",
+      "checkedAt": "2026-12-04T10:00:00+09:00",
       "conditions": {
         "adults": 4,
         "checkin": "2027-01-15",
         "checkout": "2027-01-16",
         "rooms": 1
       },
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥9,000 税・手数料込」と表示され、税込総額を確認（返金不可プラン。キャンセル無料プランは￥10,000）",
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥9,000 税・手数料込」と表示され、税込総額9,000円を確認（素泊まり・返金不可）",
       "hotelName": "Quiet Tokyo Living",
       "id": "quiet-tokyo-living-20270115",
       "location": "東京都江戸川区",
       "meal": {
         "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
+        "label": "素泊まり（食事なし）"
       },
       "planName": "（プラン名なし）",
       "planUrl": "https://www.booking.com/hotel/jp/quiet-tokyo-living.ja.html?checkin=2027-01-15&checkout=2027-01-16&group_adults=4&no_rooms=1",
@@ -1111,300 +598,84 @@
       "sourceLabel": "Booking.com"
     },
     {
-      "areaId": "tokyo",
+      "areaId": "chiba",
       "cancellation": {
-        "text": "返金不可（日程変更可）"
+        "text": "2027年1月21日前までキャンセル無料、2027年1月19日になるまでお支払い不要"
       },
-      "checkedAt": "2026-11-27T10:07:00+09:00",
-      "conditions": {
-        "adults": 4,
-        "checkin": "2027-01-15",
-        "checkout": "2027-01-16",
-        "rooms": 1
-      },
-      "evidence": "Booking.comの宿ページ料金表に「料金 ￥9,790 税・手数料込」と表示され税込総額を確認。料金表に「別 市税」の表示あり",
-      "hotelName": "ナイスホステル亀有",
-      "id": "nice-hostel-kameari-20270115",
-      "location": "東京都葛飾区",
-      "meal": {
-        "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
-      },
-      "planName": "（プラン名なし）",
-      "planUrl": "https://www.booking.com/hotel/jp/naisuhosuterugui-you.ja.html?checkin=2027-01-15&checkout=2027-01-16&group_adults=4&no_rooms=1",
-      "priceBasis": "perRoomStayTaxIncluded",
-      "priceTotal": 9790,
-      "roomType": "スタンダード 4人部屋",
-      "sourceLabel": "Booking.com"
-    },
-    {
-      "areaId": "shizuoka-east",
-      "cancellation": {
-        "text": "2027年1月1日までキャンセル無料"
-      },
-      "checkedAt": "2026-11-27T10:07:00+09:00",
-      "conditions": {
-        "adults": 4,
-        "checkin": "2027-01-15",
-        "checkout": "2027-01-16",
-        "rooms": 1
-      },
-      "evidence": "Booking.comの宿ページ料金表に「料金 ￥9,072 ＋税・手数料（￥5,800）」と表示され、合計￥14,872（税込）を確認（キャンセル無料プラン。もう一つの大人4名プランは￥15,304で予算超え）",
-      "hotelName": "Hotel MR TOMO ATAMI 401",
-      "id": "hotel-mr-tomo-atami-401-20270115",
-      "location": "静岡県熱海市",
-      "meal": {
-        "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
-      },
-      "planName": "（プラン名なし）",
-      "planUrl": "https://www.booking.com/hotel/jp/mr-tomo-atami-401.ja.html?checkin=2027-01-15&checkout=2027-01-16&group_adults=4&no_rooms=1",
-      "priceBasis": "perRoomStayTaxIncluded",
-      "priceTotal": 14872,
-      "roomType": "1ベッドルーム アパートメント（ダブルベッド2台、専用キッチン）",
-      "sourceLabel": "Booking.com"
-    },
-    {
-      "areaId": "shizuoka-east",
-      "cancellation": {
-        "text": "2027年1月1日までキャンセル無料"
-      },
-      "checkedAt": "2026-11-27T10:07:00+09:00",
-      "conditions": {
-        "adults": 4,
-        "checkin": "2027-01-15",
-        "checkout": "2027-01-16",
-        "rooms": 1
-      },
-      "evidence": "Booking.comの宿ページ料金表に「料金 ￥9,072 ＋税・手数料（￥5,800）」と表示され、合計￥14,872（税込）を確認",
-      "hotelName": "Hotel MR TOMO ATAMI 203",
-      "id": "hotel-mr-tomo-atami-203-20270115",
-      "location": "静岡県熱海市",
-      "meal": {
-        "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
-      },
-      "planName": "（プラン名なし）",
-      "planUrl": "https://www.booking.com/hotel/jp/mr-tomo-atami-203.ja.html?checkin=2027-01-15&checkout=2027-01-16&group_adults=4&no_rooms=1",
-      "priceBasis": "perRoomStayTaxIncluded",
-      "priceTotal": 14872,
-      "roomType": "1ベッドルーム アパートメント（ダブルベッド2台）",
-      "sourceLabel": "Booking.com"
-    },
-    {
-      "areaId": "kanagawa",
-      "cancellation": {
-        "text": "2027年1月19日までキャンセル無料（2027年1月17日まで支払い不要）"
-      },
-      "checkedAt": "2026-11-27T10:10:00+09:00",
+      "checkedAt": "2026-12-04T10:00:00+09:00",
       "conditions": {
         "adults": 4,
         "checkin": "2027-01-22",
         "checkout": "2027-01-23",
         "rooms": 1
       },
-      "evidence": "Booking.comの宿ページに「料金 ￥6,600 税・手数料込」「2027年1月19日前までキャンセル無料」と表示され、大人4名・1部屋の税込総額を確認",
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥9,000 税・手数料込」と表示され、税込総額9,000円を確認（朝食付き・2027年1月21日前までキャンセル無料）",
+      "hotelName": "ののてる成田",
+      "id": "nonoteru-narita-20270122",
+      "location": "千葉県成田市",
+      "meal": {
+        "code": "breakfast",
+        "label": "朝食付き（宿泊料金に含まれます）"
+      },
+      "planName": "（プラン名なし）",
+      "planUrl": "https://www.booking.com/hotel/jp/nonoterucheng-tian-nono-teru-narita.ja.html?checkin=2027-01-22&checkout=2027-01-23&group_adults=4&no_rooms=1",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 9000,
+      "roomType": "4人部屋 ガーデンビュー",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "kanagawa",
+      "cancellation": {
+        "text": "2027年1月19日前までキャンセル無料、2027年1月17日になるまでお支払い不要"
+      },
+      "checkedAt": "2026-12-04T10:00:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-01-22",
+        "checkout": "2027-01-23",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥6,600 税・手数料込」と表示され、税込総額6,600円を確認（素泊まり・2027年1月19日前までキャンセル無料）",
       "hotelName": "HOTEL I/S",
-      "id": "hotel-is-yokohama-20270122",
+      "id": "hotel-is-20270122",
       "location": "神奈川県横浜市中区",
       "meal": {
         "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
+        "label": "素泊まり（食事なし）"
       },
       "planName": "（プラン名なし）",
       "planUrl": "https://www.booking.com/hotel/jp/hoteruaiesu.ja.html?checkin=2027-01-22&checkout=2027-01-23&group_adults=4&no_rooms=1",
       "priceBasis": "perRoomStayTaxIncluded",
       "priceTotal": 6600,
-      "roomType": "4人部屋 バスタブ付",
-      "sourceLabel": "Booking.com"
-    },
-    {
-      "areaId": "kanagawa",
-      "cancellation": {
-        "text": "返金不可（日程変更可）"
-      },
-      "checkedAt": "2026-11-27T10:10:00+09:00",
-      "conditions": {
-        "adults": 4,
-        "checkin": "2027-01-22",
-        "checkout": "2027-01-23",
-        "rooms": 1
-      },
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥7,797 税・手数料込」と表示され、税込総額を確認（返金不可・日程変更可のプラン。キャンセル無料プランは￥10,396）",
-      "hotelName": "Retrospect Stay Yokohama Chinatown",
-      "id": "retrospect-stay-yokohama-chinatown-booking-20270122",
-      "location": "神奈川県横浜市中区",
-      "meal": {
-        "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
-      },
-      "planName": "（プラン名なし）",
-      "planUrl": "https://www.booking.com/hotel/jp/retrospect-stay-yokohama.ja.html?checkin=2027-01-22&checkout=2027-01-23&group_adults=4&no_rooms=1",
-      "priceBasis": "perRoomStayTaxIncluded",
-      "priceTotal": 7797,
-      "roomType": "エコノミー 4人部屋 共用バスルーム",
-      "sourceLabel": "Booking.com"
-    },
-    {
-      "areaId": "tokyo",
-      "cancellation": {
-        "text": "返金不可（日程変更可）"
-      },
-      "checkedAt": "2026-11-27T10:10:00+09:00",
-      "conditions": {
-        "adults": 4,
-        "checkin": "2027-01-22",
-        "checkout": "2027-01-23",
-        "rooms": 1
-      },
-      "evidence": "Booking.comの宿ページ料金表に「料金 ￥9,790 税・手数料込」と表示され税込総額を確認。料金表に「別 市税」の表示あり",
-      "hotelName": "ナイスホステル亀有",
-      "id": "nice-hostel-kameari-20270122",
-      "location": "東京都葛飾区",
-      "meal": {
-        "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
-      },
-      "planName": "（プラン名なし）",
-      "planUrl": "https://www.booking.com/hotel/jp/naisuhosuterugui-you.ja.html?checkin=2027-01-22&checkout=2027-01-23&group_adults=4&no_rooms=1",
-      "priceBasis": "perRoomStayTaxIncluded",
-      "priceTotal": 9790,
-      "roomType": "スタンダード 4人部屋",
-      "sourceLabel": "Booking.com"
-    },
-    {
-      "areaId": "tokyo",
-      "cancellation": {
-        "text": "返金不可"
-      },
-      "checkedAt": "2026-11-27T10:10:00+09:00",
-      "conditions": {
-        "adults": 4,
-        "checkin": "2027-01-22",
-        "checkout": "2027-01-23",
-        "rooms": 1
-      },
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥11,135 税・手数料込」と表示され、税込総額を確認（返金不可プラン。キャンセル無料プランは￥13,100）。料金表に「別 市税」の表示あり",
-      "hotelName": "東京SA旅館",
-      "id": "tokyo-sa-ryokan-20270122",
-      "location": "東京都台東区",
-      "meal": {
-        "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
-      },
-      "planName": "（プラン名なし）",
-      "planUrl": "https://www.booking.com/hotel/jp/tokyo-sa-ryokan.ja.html?checkin=2027-01-22&checkout=2027-01-23&group_adults=4&no_rooms=1",
-      "priceBasis": "perRoomStayTaxIncluded",
-      "priceTotal": 11135,
-      "roomType": "4人部屋 共用バスルーム（二段ベッド2台）",
+      "roomType": "4人部屋　バスタブ付",
       "sourceLabel": "Booking.com"
     },
     {
       "areaId": "shizuoka-east",
       "cancellation": {
-        "text": "2027年1月8日までキャンセル無料"
+        "text": "2027年1月8日前までキャンセル無料、2027年1月6日になるまでお支払い不要"
       },
-      "checkedAt": "2026-11-27T10:10:00+09:00",
+      "checkedAt": "2026-12-04T10:00:00+09:00",
       "conditions": {
         "adults": 4,
         "checkin": "2027-01-22",
         "checkout": "2027-01-23",
         "rooms": 1
       },
-      "evidence": "Booking.comの宿ページ料金表に「料金 ￥9,072 ＋税・手数料（￥5,800）」と表示され、合計￥14,872（税込）を確認（キャンセル無料プラン。もう一つの大人4名プランは￥15,304で予算超え）",
-      "hotelName": "Hotel MR TOMO ATAMI 401",
-      "id": "hotel-mr-tomo-atami-401-20270122",
-      "location": "静岡県熱海市",
-      "meal": {
-        "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
-      },
-      "planName": "（プラン名なし）",
-      "planUrl": "https://www.booking.com/hotel/jp/mr-tomo-atami-401.ja.html?checkin=2027-01-22&checkout=2027-01-23&group_adults=4&no_rooms=1",
-      "priceBasis": "perRoomStayTaxIncluded",
-      "priceTotal": 14872,
-      "roomType": "1ベッドルーム アパートメント（ダブルベッド2台、専用キッチン）",
-      "sourceLabel": "Booking.com"
-    },
-    {
-      "areaId": "shizuoka-east",
-      "cancellation": {
-        "text": "2027年1月8日までキャンセル無料"
-      },
-      "checkedAt": "2026-11-27T10:10:00+09:00",
-      "conditions": {
-        "adults": 4,
-        "checkin": "2027-01-22",
-        "checkout": "2027-01-23",
-        "rooms": 1
-      },
-      "evidence": "Booking.comの宿ページ料金表に「料金 ￥9,072 ＋税・手数料（￥5,800）」と表示され、合計￥14,872（税込）を確認",
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥9,072 ＋税・手数料（￥5,800）」と表示され、税込総額14,872円を確認（素泊まり・2027年1月8日前までキャンセル無料）",
       "hotelName": "Hotel MR TOMO ATAMI 203",
-      "id": "hotel-mr-tomo-atami-203-20270122",
+      "id": "mr-tomo-atami-203-20270122",
       "location": "静岡県熱海市",
       "meal": {
         "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
+        "label": "素泊まり（食事なし）"
       },
       "planName": "（プラン名なし）",
       "planUrl": "https://www.booking.com/hotel/jp/mr-tomo-atami-203.ja.html?checkin=2027-01-22&checkout=2027-01-23&group_adults=4&no_rooms=1",
       "priceBasis": "perRoomStayTaxIncluded",
       "priceTotal": 14872,
-      "roomType": "1ベッドルーム アパートメント（ダブルベッド2台）",
-      "sourceLabel": "Booking.com"
-    },
-    {
-      "areaId": "kanagawa",
-      "cancellation": {
-        "text": "返金不可（日程変更可）"
-      },
-      "checkedAt": "2026-11-27T10:13:00+09:00",
-      "conditions": {
-        "adults": 4,
-        "checkin": "2027-01-29",
-        "checkout": "2027-01-30",
-        "rooms": 1
-      },
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥9,343 税・手数料込」と表示され、税込総額を確認（返金不可・日程変更可のプラン。キャンセル無料プランは￥12,458）",
-      "hotelName": "Retrospect Stay Yokohama Chinatown",
-      "id": "retrospect-stay-yokohama-chinatown-booking-20270129",
-      "location": "神奈川県横浜市中区",
-      "meal": {
-        "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
-      },
-      "planName": "（プラン名なし）",
-      "planUrl": "https://www.booking.com/hotel/jp/retrospect-stay-yokohama.ja.html?checkin=2027-01-29&checkout=2027-01-30&group_adults=4&no_rooms=1",
-      "priceBasis": "perRoomStayTaxIncluded",
-      "priceTotal": 9343,
-      "roomType": "エコノミー 4人部屋 共用バスルーム",
-      "sourceLabel": "Booking.com"
-    },
-    {
-      "areaId": "tokyo",
-      "cancellation": {
-        "text": "返金不可（日程変更可）"
-      },
-      "checkedAt": "2026-11-27T10:13:00+09:00",
-      "conditions": {
-        "adults": 4,
-        "checkin": "2027-01-29",
-        "checkout": "2027-01-30",
-        "rooms": 1
-      },
-      "evidence": "Booking.comの宿ページ料金表に「料金 ￥9,790 税・手数料込」と表示され税込総額を確認。料金表に「別 市税」の表示あり",
-      "hotelName": "ナイスホステル亀有",
-      "id": "nice-hostel-kameari-20270129",
-      "location": "東京都葛飾区",
-      "meal": {
-        "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
-      },
-      "planName": "（プラン名なし）",
-      "planUrl": "https://www.booking.com/hotel/jp/naisuhosuterugui-you.ja.html?checkin=2027-01-29&checkout=2027-01-30&group_adults=4&no_rooms=1",
-      "priceBasis": "perRoomStayTaxIncluded",
-      "priceTotal": 9790,
-      "roomType": "スタンダード 4人部屋",
+      "roomType": "1ベッドルーム アパートメント",
       "sourceLabel": "Booking.com"
     },
     {
@@ -1412,86 +683,248 @@
       "cancellation": {
         "text": "返金不可"
       },
-      "checkedAt": "2026-11-27T10:13:00+09:00",
+      "checkedAt": "2026-12-04T10:00:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-01-22",
+        "checkout": "2027-01-23",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥9,500 ＋税・手数料（￥1,500）」と表示され、税込総額11,000円を確認（素泊まり・返金不可）",
+      "hotelName": "HOTEL LUANA in IKEBUKURO HIGASHINAGASAKI",
+      "id": "hotel-luana-in-ikebukuro-higashinagasaki-20270122",
+      "location": "東京都豊島区",
+      "meal": {
+        "code": "none",
+        "label": "素泊まり（食事なし）"
+      },
+      "planName": "（プラン名なし）",
+      "planUrl": "https://www.booking.com/hotel/jp/luana-in-ikebukuro-higashinagasaki.ja.html?checkin=2027-01-22&checkout=2027-01-23&group_adults=4&no_rooms=1",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 11000,
+      "roomType": "4人部屋　専用バスルーム付",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "chiba",
+      "cancellation": {
+        "text": "2027年1月28日前までキャンセル無料、2027年1月26日になるまでお支払い不要"
+      },
+      "checkedAt": "2026-12-04T10:00:00+09:00",
       "conditions": {
         "adults": 4,
         "checkin": "2027-01-29",
         "checkout": "2027-01-30",
         "rooms": 1
       },
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥11,135 税・手数料込」と表示され、税込総額を確認（返金不可プラン。キャンセル無料プランは￥13,100）。料金表に「別 市税」の表示あり",
-      "hotelName": "東京SA旅館",
-      "id": "tokyo-sa-ryokan-20270129",
-      "location": "東京都台東区",
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥9,000 税・手数料込」と表示され、税込総額9,000円を確認（朝食付き・2027年1月28日前までキャンセル無料）",
+      "hotelName": "ののてる成田",
+      "id": "nonoteru-narita-20270129",
+      "location": "千葉県成田市",
       "meal": {
-        "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
+        "code": "breakfast",
+        "label": "朝食付き（宿泊料金に含まれます）"
       },
       "planName": "（プラン名なし）",
-      "planUrl": "https://www.booking.com/hotel/jp/tokyo-sa-ryokan.ja.html?checkin=2027-01-29&checkout=2027-01-30&group_adults=4&no_rooms=1",
+      "planUrl": "https://www.booking.com/hotel/jp/nonoterucheng-tian-nono-teru-narita.ja.html?checkin=2027-01-29&checkout=2027-01-30&group_adults=4&no_rooms=1",
       "priceBasis": "perRoomStayTaxIncluded",
-      "priceTotal": 11135,
-      "roomType": "4人部屋 共用バスルーム（二段ベッド2台）",
+      "priceTotal": 9000,
+      "roomType": "4人部屋 ガーデンビュー",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "kanagawa",
+      "cancellation": {
+        "text": "2027年1月24日前までキャンセル無料、2027年1月22日になるまでお支払い不要"
+      },
+      "checkedAt": "2026-12-04T10:00:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-01-29",
+        "checkout": "2027-01-30",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥11,894 税・手数料込」と表示され、税込総額11,894円を確認（素泊まり・2027年1月24日前までキャンセル無料）",
+      "hotelName": "RetroSpect Stay Yokohama - Vacation STAY 03277v",
+      "id": "retrospect-stay-yokohama-vacation-stay-03277v-20270129",
+      "location": "神奈川県横浜市中区",
+      "meal": {
+        "code": "none",
+        "label": "素泊まり（食事なし）"
+      },
+      "planName": "（プラン名なし）",
+      "planUrl": "https://www.booking.com/hotel/jp/retrospect-stay-yokohama-vacation-stay-03277v.ja.html?checkin=2027-01-29&checkout=2027-01-30&group_adults=4&no_rooms=1",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 11894,
+      "roomType": "スタジオ",
       "sourceLabel": "Booking.com"
     },
     {
       "areaId": "shizuoka-east",
       "cancellation": {
-        "text": "2027年1月15日までキャンセル無料"
+        "text": "2027年1月15日前までキャンセル無料、2027年1月13日になるまでお支払い不要"
       },
-      "checkedAt": "2026-11-27T10:13:00+09:00",
+      "checkedAt": "2026-12-04T10:00:00+09:00",
       "conditions": {
         "adults": 4,
         "checkin": "2027-01-29",
         "checkout": "2027-01-30",
         "rooms": 1
       },
-      "evidence": "Booking.comの宿ページ料金表に「料金 ￥9,072 ＋税・手数料（￥5,800）」と表示され、合計￥14,872（税込）を確認（キャンセル無料プラン。もう一つの大人4名プランは￥15,304で予算超え）",
-      "hotelName": "Hotel MR TOMO ATAMI 401",
-      "id": "hotel-mr-tomo-atami-401-20270129",
-      "location": "静岡県熱海市",
-      "meal": {
-        "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
-      },
-      "planName": "（プラン名なし）",
-      "planUrl": "https://www.booking.com/hotel/jp/mr-tomo-atami-401.ja.html?checkin=2027-01-29&checkout=2027-01-30&group_adults=4&no_rooms=1",
-      "priceBasis": "perRoomStayTaxIncluded",
-      "priceTotal": 14872,
-      "roomType": "1ベッドルーム アパートメント（ダブルベッド2台、専用キッチン）",
-      "sourceLabel": "Booking.com"
-    },
-    {
-      "areaId": "shizuoka-east",
-      "cancellation": {
-        "text": "2027年1月15日までキャンセル無料"
-      },
-      "checkedAt": "2026-11-27T10:13:00+09:00",
-      "conditions": {
-        "adults": 4,
-        "checkin": "2027-01-29",
-        "checkout": "2027-01-30",
-        "rooms": 1
-      },
-      "evidence": "Booking.comの宿ページ料金表に「料金 ￥9,072 ＋税・手数料（￥5,800）」と表示され、合計￥14,872（税込）を確認",
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥9,072 ＋税・手数料（￥5,800）」と表示され、税込総額14,872円を確認（素泊まり・2027年1月15日前までキャンセル無料）",
       "hotelName": "Hotel MR TOMO ATAMI 203",
-      "id": "hotel-mr-tomo-atami-203-20270129",
+      "id": "mr-tomo-atami-203-20270129",
       "location": "静岡県熱海市",
       "meal": {
         "code": "none",
-        "label": "未確認（料金表に食事の記載なし）"
+        "label": "素泊まり（食事なし）"
       },
       "planName": "（プラン名なし）",
       "planUrl": "https://www.booking.com/hotel/jp/mr-tomo-atami-203.ja.html?checkin=2027-01-29&checkout=2027-01-30&group_adults=4&no_rooms=1",
       "priceBasis": "perRoomStayTaxIncluded",
       "priceTotal": 14872,
-      "roomType": "1ベッドルーム アパートメント（ダブルベッド2台）",
+      "roomType": "1ベッドルーム アパートメント",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "tokyo",
+      "cancellation": {
+        "text": "一部返金可（キャンセルは宿泊料金の50%を請求、ノーショーは100%請求）"
+      },
+      "checkedAt": "2026-12-04T10:00:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-01-29",
+        "checkout": "2027-01-30",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥5,852 ＋税・手数料（￥4,085）」と表示され、税込総額9,937円を確認（素泊まり・一部返金可）。デポジット20,000円の表示あり",
+      "hotelName": "Kohoku Apartment",
+      "id": "kohoku-apartment-20270129",
+      "location": "東京都足立区",
+      "meal": {
+        "code": "none",
+        "label": "素泊まり（食事なし）"
+      },
+      "planName": "（プラン名なし）",
+      "planUrl": "https://www.booking.com/hotel/jp/kohoku-apartment.ja.html?checkin=2027-01-29&checkout=2027-01-30&group_adults=4&no_rooms=1",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 9937,
+      "roomType": "スタンダード 4人部屋",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "chiba",
+      "cancellation": {
+        "text": "2027年2月4日前までキャンセル無料、2027年2月2日になるまでお支払い不要"
+      },
+      "checkedAt": "2026-12-04T10:00:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-02-05",
+        "checkout": "2027-02-06",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥9,000 税・手数料込」と表示され、税込総額9,000円を確認（朝食付き・2027年2月4日前までキャンセル無料）",
+      "hotelName": "ののてる成田",
+      "id": "nonoteru-narita-20270205",
+      "location": "千葉県成田市",
+      "meal": {
+        "code": "breakfast",
+        "label": "朝食付き（宿泊料金に含まれます）"
+      },
+      "planName": "（プラン名なし）",
+      "planUrl": "https://www.booking.com/hotel/jp/nonoterucheng-tian-nono-teru-narita.ja.html?checkin=2027-02-05&checkout=2027-02-06&group_adults=4&no_rooms=1",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 9000,
+      "roomType": "4人部屋 ガーデンビュー",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "kanagawa",
+      "cancellation": {
+        "text": "2027年2月2日前までキャンセル無料、2027年1月31日になるまでお支払い不要"
+      },
+      "checkedAt": "2026-12-04T10:00:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-02-05",
+        "checkout": "2027-02-06",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥7,700 税・手数料込」と表示され、税込総額7,700円を確認（素泊まり・2027年2月2日前までキャンセル無料）",
+      "hotelName": "HOTEL I/S",
+      "id": "hotel-is-20270205",
+      "location": "神奈川県横浜市中区",
+      "meal": {
+        "code": "none",
+        "label": "素泊まり（食事なし）"
+      },
+      "planName": "（プラン名なし）",
+      "planUrl": "https://www.booking.com/hotel/jp/hoteruaiesu.ja.html?checkin=2027-02-05&checkout=2027-02-06&group_adults=4&no_rooms=1",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 7700,
+      "roomType": "4人部屋　バスタブ付",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "shizuoka-east",
+      "cancellation": {
+        "text": "2027年1月22日前までキャンセル無料、2027年1月20日になるまでお支払い不要"
+      },
+      "checkedAt": "2026-12-04T10:00:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-02-05",
+        "checkout": "2027-02-06",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥9,072 ＋税・手数料（￥5,800）」と表示され、税込総額14,872円を確認（素泊まり・2027年1月22日前までキャンセル無料）",
+      "hotelName": "Hotel MR TOMO ATAMI 201",
+      "id": "mr-tomo-atami-201-20270205",
+      "location": "静岡県熱海市",
+      "meal": {
+        "code": "none",
+        "label": "素泊まり（食事なし）"
+      },
+      "planName": "（プラン名なし）",
+      "planUrl": "https://www.booking.com/hotel/jp/mr-tomo-atami-201.ja.html?checkin=2027-02-05&checkout=2027-02-06&group_adults=4&no_rooms=1",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 14872,
+      "roomType": "1ベッドルーム アパートメント",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "tokyo",
+      "cancellation": {
+        "text": "2027年1月6日前までキャンセル無料、2027年1月4日になるまでお支払い不要"
+      },
+      "checkedAt": "2026-12-04T10:00:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-02-05",
+        "checkout": "2027-02-06",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥10,208 税・手数料込」と表示され、税込総額10,208円を確認（素泊まり・2027年1月6日前までキャンセル無料）",
+      "hotelName": "Hananosato Akabane - Vacation STAY 06136v",
+      "id": "hananosato-akabane-vacation-stay-06136v-20270205",
+      "location": "東京都北区",
+      "meal": {
+        "code": "none",
+        "label": "素泊まり（食事なし）"
+      },
+      "planName": "（プラン名なし）",
+      "planUrl": "https://www.booking.com/hotel/jp/hananosato-akabane-vacation-stay-06136v.ja.html?checkin=2027-02-05&checkout=2027-02-06&group_adults=4&no_rooms=1",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 10208,
+      "roomType": "アパートメント",
       "sourceLabel": "Booking.com"
     }
   ],
   "about": {
     "rule": "登録できるのは、予約ページで空室と「1部屋あたり・泊数合計・税込」の総額を実際に確認できた宿だけ。1人あたりの料金は登録しない。",
-    "status": "確認済みの宿は55件（2026-11-27 10:13 JST 時点。2026-12-04分8件、12-11分9件、12-18分8件、12-25分5件、2027-01-01分2件、01-08分6件、01-15分6件、01-22分6件、01-29分5件）。予算15,000円条件でBooking.comの予約ページを直接確認して再登録。11/27分6件は対象期間外のため削除。Jun Resort 九十九里は全日で57,114円〜63,460円と予算超えのため除外。扇大橋アパートメントは清掃料金等が別途かかり税込総額が確認できないため除外。HOTEL I/S（12/18）は空室なし、ホテルリブマックス2軒（01/29）とホテルリブマックス新横浜（12/25）は会員限定料金のみ、NEW Disney Asakusa（12/25）は空室なし、ホテルマイステイズ横浜（01/29）は予算超えのため除外。",
+    "status": "確認済みの宿は34件（2026-12-04 10:12 JST 時点。12-11分5件、12-18分4件、12-25分3件、2027-01-01分2件、01-08分4件、01-15分4件、01-22分4件、01-29分4件、02-05分4件）。予算15,000円条件でBooking.comの予約ページを直接確認して再登録。12/04分8件は対象期間外のため削除。12-25と01-01の熱海（shizuoka-east）は最安でも予算超えのため0件、01-01の神奈川も0件。埼玉・茨城・栃木・群馬と湯河原は未確認。ローリズ相模大野（12/25）は2部屋分の表示のため除外、HOTEL I/S（01/29）は4人部屋なしのため除外、Narita Airport Samurai Hostel（01/22）は2部屋分の表示のため除外、Retrospect Stay Yokohama Chinatownなど会員限定料金のみの宿は除外。",
     "reason": "2026-11-24 にブラウザで楽天トラベルとBooking.comを実際に開いて確認し、条件に合う6件を登録した（楽天1件・Booking.com 5件。うちJun Resort 九十九里は即時確定ではない問い合わせ型）。熱海と東京は同じ条件で1万円以内の該当がなかった（東京の最安は女性専用・会員限定のため対象外）。",
     "limit": "このアプリは予約サイトから自動で空室を取りに行かない。画面に出るのは、人が予約ページを開いて確認し、このファイルに追加した宿だけ。",
     "howToAdd": "ブラウザで予約ページを開き、宿名・部屋タイプ・1部屋総額（税込）・食事条件・キャンセル条件を確認してから entries に追加する。項目の説明は README.md の「データの追加方法」。追加後は npm run validate で検証する。"
